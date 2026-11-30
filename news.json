@@ -1,23 +1,383 @@
 {
-  "updated_at": "2026-11-29 19:56 UTC",
+  "updated_at": "2026-11-30 01:49 UTC",
   "items": [
     {
-      "title": "İspanya'da ilk anketlere göre sağ blok kazanıyor",
+      "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+      "summary": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-30 00:47 UTC"
+    },
+    {
+      "title": "Why Argentina’s Congress passed gambling restrictions after years of delay",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss",
+      "summary": "Political insiders say a recent visit from Pope Leo XIV helped propel a long-stagnant bill to unanimous Senate approval.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-30 00:29 UTC"
+    },
+    {
+      "title": "Spain’s far-right Vox leader celebrates Sanchez defeat",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
+      "summary": "Far-right Vox leader Santiago Abascal hailed Pedro Sanchez’s election defeat shortly after the prime minister conceded.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-30 00:14 UTC"
+    },
+    {
+      "title": "How Gambian women turn plastic waste into livelihoods",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss",
+      "summary": "From discarded bags to handmade goods, women are finding value in what others throw away.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-30 00:11 UTC"
+    },
+    {
+      "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+      "summary": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-30 00:02 UTC"
+    },
+    {
+      "title": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+      "summary": "Araghchi says 'no new development' in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-30 00:00 UTC"
+    },
+    {
+      "title": "Pedro Sanchez concedes defeat in Spanish election",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+      "summary": "Spanish Prime Minister Pedro Sanchez has conceded defeat.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 23:57 UTC"
+    },
+    {
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "source": "BBC World",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 23:19 UTC"
+    },
+    {
+      "title": "Spain’s conservative People’s Party celebrates election victory",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
+      "summary": "Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 23:19 UTC"
+    },
+    {
+      "title": "Formula 1 fans say it’s ‘worthwhile spending the money’",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss",
+      "summary": "Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 23:08 UTC"
+    },
+    {
+      "title": "İspanya'da Halk Partisi lideri Alberto Nunez Feijoo seçim zaferini ilan etti",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e69c/live/1c76bc60-ec48-11f1-99a1-253766e7ad8b.png",
+      "link": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss",
+      "summary": "İspanya'da halk 1970'lerden bu yana en yüksek katılımla sandık başına gitti. Merkez sağdaki Halk Partisi seçim zaferi ilan etti. Alberto Nunez Feijoo'un Halk Partisi, oyların yüzde 32'sinden fazlasını almaya hazırlanıyor.",
+      "source": "BBC Türkçe",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 23:03 UTC"
+    },
+    {
+      "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
+      "summary": "US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 22:59 UTC"
+    },
+    {
+      "title": "Bukele threatens Haitian gang members if they do not surrender",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
+      "summary": "The Salvadoran president warns gangs to disarm and return missing technicians, or 'what comes next won't be pretty'.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 22:18 UTC"
+    },
+    {
+      "title": "İspanyollar genel seçimlerde tercihlerini 8 yıl sonra sağ bloktan yana kullandı",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/dunya/ispanyollar-genel-secimlerde-tercihlerini-8-yil-sonra-sag-bloktan-yana-kullandi-964828.html",
+      "summary": "İspanya'da yapılan erken genel seçimleri ana muhalefetteki sağ görüşlü Halk Partisi kazanırken, diğer sağ görüşlü parti Vox ile koalisyon hükümeti kurabilmek için yeterli meclis çoğunluğunu yakaladı.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 22:17 UTC"
+    },
+    {
+      "title": "Kırklarelinde eğitime bir günlük kar engeli",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/turkiye/kirklarelinde-egitime-bir-gunluk-kar-engeli-964827.html",
+      "summary": "Kırklarelinin Kofçaz ilçesinde etkili olan kar yağışı ve buzlanma riski nedeniyle 30 Kasım Pazartesi günü eğitime bir gün ara verildi.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 22:08 UTC"
+    },
+    {
+      "title": "Yunanistan, FIBA 2027 Dünya Kupası'na katılamayacak",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/dunya/yunanistan-fiba-2027-dunya-kupasina-katilamayacak-964826.html",
+      "summary": "2027 FIBA Dünya Kupası Avrupa Elemeleri'nde deplasmanda İspanya'ya 8374 yenilen Yunanistan, turnuvaya katılma şansını matematiksel olarak kaybetti.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 22:06 UTC"
+    },
+    {
+      "title": "Yunanistan, FIBA 2027 Dünya Kupası'na katılamayacak",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/spor/yunanistan-fiba-2027-dunya-kupasina-katilamayacak/4142394",
+      "summary": "2027 FIBA Dünya Kupası Avrupa Elemeleri'nde deplasmanda İspanya'ya 83-74 yenilen Yunanistan, turnuvaya katılma şansını matematiksel olarak kaybetti.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 21:58 UTC"
+    },
+    {
+      "title": "Arap Koalisyonu: Yemen'de Husilere ait 16 askeri hedefi imha ettik",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/dunya/arap-koalisyonu-yemende-husilere-ait-16-askeri-hedefi-imha-ettik-964825.html",
+      "summary": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, Husilere ait 16 askeri hedefi imha ettiğini açıkladı.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 21:46 UTC"
+    },
+    {
+      "title": "Asgari ücret maratonu başlıyor",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonu-basliyor-964824.html",
+      "summary": "Milyonlarca çalışanı ilgilendiren yeni asgari ücreti belirleme çalışmaları kapsamında, hükümet, işçi ve işveren tarafı görüşmelere aralık ayında başlayacak.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 21:40 UTC"
+    },
+    {
+      "title": "Borsa İstanbul şirketlerine dahilde işleme izni: Ülker'in ihracat hedefi 151,8 milyon dolar - Foreks.com",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUk9VUUh6bV9SWU9zUmhYMnFwVFVMeU9TZGtqc2YxRlI0aTNIZ21xcWNZMk5lOFZvbUJSNTh2Mmd5N2ZIclRQTGo4am9ScFdwZkQ0QUpyWVYzcDEtUDZET0Z1dzRnLVJxSUV3R3NYbzR5UzAwSUZCUXBLcWRoV25WWThLYW5OeWxJREpsakZVWWNJQkpSdWkyWi1BN3ZPbF9fcGlodzM2OGRMdTFTa3doRHN3NXp4c3FjXzNuSnJ5dFdLemlERUhpVzF0dEtvWnlvZDY3ZHFmYWlyaG1ReHNpbGRTN1JmYzdwTUZzanROWFU0cW5lWk5FdE1GQ09nVmtt?oc=5",
+      "summary": "Borsa İstanbul şirketlerine dahilde işleme izni: Ülker'in ihracat hedefi 151,8 milyon dolar Foreks.com",
+      "source": "Google News - Piyasalar",
+      "category": "Piyasalar",
+      "published_at": "2026-11-29 21:40 UTC"
+    },
+    {
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "source": "BBC World",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 21:25 UTC"
+    },
+    {
+      "title": "İspanya neden erken seçime gitti?",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81cf/live/ee42c1d0-ec2a-11f1-b659-7b4e279c9af4.jpg",
+      "link": "https://www.bbc.com/turkce/articles/c6lywr2w8lrzo?at_medium=RSS&at_campaign=rss",
+      "summary": "İspanya'da sosyalist Başbakan Pedro Sanchez, milletvekillerinin İspanya'nın konut yasalarında planlanan değişiklikleri reddetmesinin ardından seçimi sekiz ay erkene aldı.",
+      "source": "BBC Türkçe",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 21:20 UTC"
+    },
+    {
+      "title": "Libya'dan AP'nin TürkiyeLibya deniz yetki anlaşmasına ilişkin kararına tepki",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/dunya/libyadan-apnin-turkiye-libya-deniz-yetki-anlasmasina-iliskin-kararina-tepki-964823.html",
+      "summary": "Libya Ulusal Birlik Hükümeti Dışişleri Bakanlığı, Avrupa Parlamentosu AP Genel Kurulu'nda, Türkiye ile Libya arasında 2019'da imzalanan deniz yetki alanlarının sınırlandırılmasına ilişkin mutabakat muhtırası hakkında kabul edilen karara tepki gösterdi.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 21:18 UTC"
+    },
+    {
+      "title": "Ambulans şoförünü darbeden şüpheli gözaltına alındı",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/turkiye/ambulans-soforunu-darbeden-supheli-gozaltina-alindi-964822.html",
+      "summary": "Emniyet Genel Müdürlüğü EGM, İzmir'de ambulans sürücüsünü darbeden şüphelinin yakalandığını duyurdu.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 21:15 UTC"
+    },
+    {
+      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+      "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 21:14 UTC"
+    },
+    {
+      "title": "BUDO'nun bazı seferlerine hava engeli",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/turkiye/budonun-bazi-seferlerine-hava-engeli-964821.html",
+      "summary": "Bursa Deniz Otobüslerinin BUDO yarınki 12 seferi olumsuz hava şartları nedeniyle iptal edildi.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 21:13 UTC"
+    },
+    {
+      "title": "Egypt football fans pay tribute to victims of road tragedy",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
+      "summary": "Supporters of Al Ahly recited verses from the Holy Quran in memory of the victims of the Ring Road accident in Cairo.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 21:13 UTC"
+    },
+    {
+      "title": "Resmi Gazete'de bugün (30.11.2026)",
+      "image": "https://geoim.bloomberght.com/l/2026/11/30/ver1795986094/3796016/jpg/320x180",
+      "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-30112026-3796016",
+      "summary": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
+      "source": "Bloomberg HT",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-11-29 21:00 UTC"
+    },
+    {
+      "title": "Piyasalar şahin Merkez Bankası’nı sevdi - Ekonomim",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeWduTFVISjRITkxIaVhnZlVJS2pzR0tLc3ZZenNRME43d3lvRU9PYlBDaHVuN1dFVmhOYUhWclFzS0tCRDBRVDZVZTNLVG12ZTJXNTZuZ0tTUW0tWmh6b3R1MzlmLUh1bE51OFdtRjZCc25WVmRpZ3MwNmN3VlRBWjV1ZUtyTnhQaFE?oc=5",
+      "summary": "Piyasalar şahin Merkez Bankası’nı sevdi Ekonomim",
+      "source": "Google News - Ekonomi",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-11-29 21:00 UTC"
+    },
+    {
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee43/live/e511b200-ec35-11f1-99b6-a35a62fa4264.jpg",
+      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "source": "BBC World",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 21:00 UTC"
+    },
+    {
+      "title": "İspanya seçimleri: Aşırı sağdaki VOX neyi savunuyor?",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ffdc/live/60380830-ec36-11f1-a094-5fdc692f3e33.png",
+      "link": "https://www.bbc.com/turkce/articles/c6gm3xv9vlxno?at_medium=RSS&at_campaign=rss",
+      "summary": "İspanya'da seçimin ilk sonuçları Feijóo'yı, İspanya'nın bir sonraki başbakanı olmaya en yakın isim olarak gösteriyor. Aşırı sağdaki İspanya'daki VOX partisinin lideri Santiago Abascal da ilk sonuçlara göre seçimin kazanlarından oldu.",
+      "source": "BBC Türkçe",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 20:55 UTC"
+    },
+    {
+      "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
+      "summary": "Formula One’s youngest world champion, Kimi Antonelli, won Sunday’s Qatar Grand Prix.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 20:55 UTC"
+    },
+    {
+      "title": "İspanyollar genel seçimlerde tercihlerini 8 yıl sonra sağ bloktan yana kullandı",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/ispanyollar-genel-secimlerde-tercihlerini-8-yil-sonra-sag-bloktan-yana-kullandi/4142373",
+      "summary": "İspanya'da yapılan erken genel seçimleri ana muhalefetteki sağ görüşlü Halk Partisi (PP) kazanırken, diğer sağ görüşlü parti Vox ile koalisyon hükümeti kurabilmek için yeterli meclis çoğunluğunu yakaladı.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 20:48 UTC"
+    },
+    {
+      "title": "İşitme engelli genç güreşçiler serbest stilde de Avrupa şampiyonu oldu",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/spor/isitme-engelli-genc-guresciler-serbest-stilde-de-avrupa-sampiyonu-oldu/4142369",
+      "summary": "Avrupa İşitme Engelliler Güreş Şampiyonası'nda Türkiye 17 ve 20 yaş altı milli takımları, grekoromenden sonra serbest stilde de zirvede yer aldı.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 20:39 UTC"
+    },
+    {
+      "title": "Hürmüz Boğazı'nda bugün 3 petrol tankeri mayına çarptı",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/dunya/hurmuz-bogazinda-bugun-3-petrol-tankeri-mayina-carpti-964820.html",
+      "summary": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın güneyinde, Umman'a ait Ganem Adası yakınlarında bir petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 20:37 UTC"
+    },
+    {
+      "title": "İran Devrim Muhafızları: Hürmüz Boğazı'nda bugün 3. petrol tankeri mayına çarparak patladı",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-bugun-3-petrol-tankeri-mayina-carparak-patladi/4142360",
+      "summary": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın güneyinde, Umman'a ait Ganem Adası yakınlarında bir petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 20:24 UTC"
+    },
+    {
+      "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+      "summary": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 20:17 UTC"
+    },
+    {
+      "title": "İsrail, ABD baskısı sonucunda Uluslararası İstikrar Gücü'nün Gazze'ye girmesine izin verme kararı aldı",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/israil-abd-baskisi-sonucunda-uluslararasi-istikrar-gucunun-gazzeye-girmesine-izin-verme-karari-aldi/4142349",
+      "summary": "İsrail, uzun süredir ilerlemesine müsaade etmemesi nedeniyle baskı gördüğü ABD Başkanı Donald Trump'ın Gazze planı kapsamında, Uluslararası İstikrar Gücü'nün (ISF) ilk pilot grubunun Gazze'ye girmesine izin verme kararı aldı.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 20:10 UTC"
+    },
+    {
+      "title": "Milli tenisçi İpek Öz, Arjantin'deki WTA 125 turnuvasında çiftler şampiyonu oldu",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/spor/milli-tenisci-ipek-oz-arjantindeki-wta-125-turnuvasinda-ciftler-sampiyonu-oldu/4142341",
+      "summary": "İpek Öz ile İtalyan Nuria Brancaccio, Arjantin Açık Kadınlar Tenis Turnuvası'nda çiftlerde şampiyonluğa ulaştı.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 20:00 UTC"
+    },
+    {
+      "title": "İspanya'da oy kullanma işlemi sona erdi",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/dunya/ispanyada-oy-kullanma-islemi-sona-erdi-964819.html",
+      "summary": "İspanya'da bugün yapılan erken genel seçimde, bir saat geride olan Kanarya Adaları dışında tüm ülkede oy kullanma işlemi yerel saatle 20.00'de TSİ 22.00 sona erdi.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-11-29 19:55 UTC"
+    },
+    {
+      "title": "The Economist reads 2027 as the year of cheap weapons - ssbulten.com.tr",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeUdVbWpUTi1EdzAtZnJEUVY3ZmdkMnJteDNQMHdJMXhGMzJMaU1xNVVpTUlIZWpDY1ExaFF3Qk5CYTBfUElKTGU2dEl6NG1WTWF3Y1BqdXlUNENrQlE1UENHcW1UUVgxNWFpaWcxeUFqbThqaUhGRDJhdTZlRVFSUWM1Q0gyQ3c1OHFHQy1fYw?oc=5",
+      "summary": "The Economist reads 2027 as the year of cheap weapons ssbulten.com.tr",
+      "source": "Google News - Küresel Teknoloji",
+      "category": "Teknoloji ve Bilim",
+      "published_at": "2026-11-29 19:54 UTC"
+    },
+    {
+      "title": "İspanya'da ilk verilere göre sağ blok kazanıyor",
       "image": "https://geoim.bloomberght.com/l/2026/11/29/ver1795981538/3796015/jpg/320x180",
       "link": "https://www.bloomberght.com/ispanya-da-secimlere-yuksek-katilim-3796015",
       "summary": "İspanya'da bugün yapılan erken genel seçimde, bir saat geride olan Kanarya Adaları dışında tüm ülkede oy kullanma işlemi yerel saatle 20.00'de (TSİ 22.00) sona erdi.",
       "source": "Bloomberg HT",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-11-29 19:44 UTC"
-    },
-    {
-      "title": "İspanyollar kritik seçimde sandık başına gitti, katılım yüksek",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81cf/live/ee42c1d0-ec2a-11f1-b659-7b4e279c9af4.jpg",
-      "link": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss",
-      "summary": "İspanya'da ana karadaki oy verme merkezlerindeki oy verme işlemi, son yılların en yüksek katılımıyla tamamlandı. İçişleri Bakanlığı verilerine göre, erken seçimde oy verme işleminin bitmesine kısa bir süre kala katılım oranı %67'yi aştı.",
-      "source": "BBC Türkçe",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 19:43 UTC"
     },
     {
       "title": "Sinop'ta toprak kayması nedeniyle apartman boşaltıldı",
@@ -29,42 +389,6 @@
       "published_at": "2026-11-29 19:39 UTC"
     },
     {
-      "title": "İspanya seçimleri: Sanchez iktidarda kalabilecek mi, aşırı sağcı Vox kilit parti mi olacak?",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de07/live/36207e40-e9a9-11f1-a094-5fdc692f3e33.jpg",
-      "link": "https://www.bbc.com/turkce/articles/c6lywr2w8lrzo?at_medium=RSS&at_campaign=rss",
-      "summary": "İspanya'da 29 Kasım Pazar günü erken seçim yapılacak. Seçmenler, sosyalist yönetimin devamı veya aşırı sağcı Vox'un muhtemel desteğiyle muhafazakarların liderliğinde kurulacak bir hükümet arasında tercih yapacak.",
-      "source": "BBC Türkçe",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 19:35 UTC"
-    },
-    {
-      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
-      "summary": "Human rights groups call Noack's arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 19:34 UTC"
-    },
-    {
-      "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
-      "summary": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 19:34 UTC"
-    },
-    {
-      "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
-      "summary": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 19:32 UTC"
-    },
-    {
       "title": "Beynimiz aynı anda birden çok işi yapmaya 'uygun değil'",
       "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f1d/live/46da7f50-ce0c-11f1-9f55-cdc56e9c248c.jpg",
       "link": "https://www.bbc.com/turkce/articles/cklye8l1nypno?at_medium=RSS&at_campaign=rss",
@@ -72,15 +396,6 @@
       "source": "BBC Türkçe",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-11-29 19:31 UTC"
-    },
-    {
-      "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
-      "summary": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 19:30 UTC"
     },
     {
       "title": "OPEC+ kilit konularda anlaşmaya varamadı",
@@ -92,49 +407,13 @@
       "published_at": "2026-11-29 19:29 UTC"
     },
     {
-      "title": "Over 1,000 migrants rescued off Greek coast",
+      "title": "Husiler: Suudi Arabistan'da gaz istasyonları da dahil 5 noktayı hedef aldık",
       "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
-      "summary": "More than 1,000 rescued migrants have arrived to the Greek island of Crete in 48 hours.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 19:25 UTC"
-    },
-    {
-      "title": "Exit poll puts Spain’s conservatives and far right within reach of majority",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
-      "summary": "Socialist Prime Minister Pedro Sanchez's party was projected to finish second.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 19:20 UTC"
-    },
-    {
-      "title": "Saudi-led coalition urges Houthis to return to negotiations",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
-      "summary": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 19:14 UTC"
-    },
-    {
-      "title": "Husiler: Suudi Arabistan'da El-Osmaniye Gaz Tesisi ile Şedgum Gaz İstasyonu'nu hedef aldık",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanda-el-osmaniye-gaz-tesisi-ile-sedgum-gaz-istasyonunu-hedef-aldik/4142311",
-      "summary": "Husiler, Suudi Arabistan'da El-Ahsa'daki El-Osmaniye Gaz Tesisi ile Doğu Bölgesi'ndeki Şedgum Gaz İstasyonu'nu hedef aldıklarını bildirdi.",
+      "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanda-gaz-istasyonlari-da-dahil-5-noktayi-hedef-aldik/4142311",
+      "summary": "Yemen'de İran destekli Husiler, Suudi Arabistan'ın El-Ahsa bölgesindeki El-Osmaniyye Gaz Tesisi ile Doğu Bölgesi'ndeki Şedgum Gaz İstasyonu'nun da aralarında bulunduğu hedeflere 5 saldırı düzenlediklerini duyurdu.",
       "source": "Anadolu Ajansı",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-11-29 19:09 UTC"
-    },
-    {
-      "title": "Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man City",
-      "image": "",
-      "link": "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city?traffic_source=rss",
-      "summary": "Timber levels with just seven minutes left as Arsenal defender's goal survives VAR check for handball and possible foul.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 18:57 UTC"
     },
     {
       "title": "İsrail'in ateşkese rağmen Lübnan'ın güneyine yönelik saldırıları sürüyor",
@@ -153,15 +432,6 @@
       "source": "TRT Haber",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-11-29 18:30 UTC"
-    },
-    {
-      "title": "Spain election results live: Exit polls project People’s Party win",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
-      "summary": "Millions of people have cast ballots in snap general election called by Prime Minister Pedro Sanchez.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 18:27 UTC"
     },
     {
       "title": "İsrail'de Netanyahu - Eisenkot görüşmesinden 'ulusal birlik hükümeti' çıkmadı",
@@ -200,15 +470,6 @@
       "published_at": "2026-11-29 18:21 UTC"
     },
     {
-      "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
-      "image": "",
-      "link": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss",
-      "summary": "World champ finishes ahead of Mercedes teammate George Russell, who led for most of the race but was unlucky in the end.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 18:08 UTC"
-    },
-    {
       "title": "Mısır'daki tanker kazasında can kaybı 34'e yükseldi",
       "image": "",
       "link": "https://www.aa.com.tr/tr/dunya/misirdaki-tanker-kazasinda-can-kaybi-34e-yukseldi/4142257",
@@ -236,15 +497,6 @@
       "published_at": "2026-11-29 17:50 UTC"
     },
     {
-      "title": "Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup",
-      "image": "",
-      "link": "https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss",
-      "summary": "Sri Lanka A claim last-wicket win in a low-scoring final against Pakistan A to secure their third Asian title.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 17:49 UTC"
-    },
-    {
       "title": "A Milli Erkek Basketbol Takımı İzlanda'yı mağlup etti",
       "image": "",
       "link": "https://www.trthaber.com/haber/turkiye/a-milli-erkek-basketbol-takimi-izlandayi-maglup-etti-964816.html",
@@ -263,47 +515,11 @@
       "published_at": "2026-11-29 17:36 UTC"
     },
     {
-      "title": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss",
-      "summary": "Two die in a shipwreck as hundreds shelter outdoors ahead of heavy rain and gale-force winds.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 17:35 UTC"
-    },
-    {
-      "title": "Myanmar air raids kill at least 70 civilians, including children",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
-      "summary": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 17:32 UTC"
-    },
-    {
-      "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss",
-      "summary": "Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al-Aqsa Mosque in occupied East Jerusalem.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 17:20 UTC"
-    },
-    {
       "title": "Kar yağışı nedeniyle Dereköy Sınır Kapısı'nda trafik yoğunluğu yaşanıyor",
       "image": "",
       "link": "https://www.trthaber.com/haber/turkiye/kar-yagisi-nedeniyle-derekoy-sinir-kapisinda-trafik-yogunlugu-yasaniyor-964815.html",
       "summary": "Kırklareli'nde etkili olan kar yağışı nedeniyle Bulgaristan'a ulaşımın sağlandığı Dereköy Sınır Kapısı'nda trafik yoğunluğu oluştu.",
       "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 17:10 UTC"
-    },
-    {
-      "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
-      "summary": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.",
-      "source": "Al Jazeera",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-11-29 17:10 UTC"
     },
@@ -317,33 +533,6 @@
       "published_at": "2026-11-29 17:07 UTC"
     },
     {
-      "title": "Rusya akaryakıt ithalatını artırmayı planlıyor",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/ekonomi/rusya-akaryakit-ithalatini-artirmayi-planliyor/4142230",
-      "summary": "Rusya Başbakan Yardımcısı Aleksandr Novak, ülkenin iç piyasasındaki akaryakıt arzını artırmak için ithalatı ve yurt içi üretimi artırmayı planladıklarını söyledi.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 16:56 UTC"
-    },
-    {
-      "title": "İran Dışişleri Bakanı Erakçi: ABD ile müzakerelerde yeni bir gelişme yok",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/dunya/iran-disisleri-bakani-erakci-abd-ile-muzakerelerde-yeni-bir-gelisme-yok/4142223",
-      "summary": "İran Dışişleri Bakanı Abbas Erakçi, ABD ile müzakerelerde kayda değer yeni bir gelişme olmadığını belirterek, Tahran'ın iki günlük planının hala masada olduğunu söyledi.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 16:36 UTC"
-    },
-    {
-      "title": "Al Sharq Forum 2026'da Arapçanın dijital dünyadaki yeri ele alındı",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/gundem/al-sharq-forum-2026da-arapcanin-dijital-dunyadaki-yeri-ele-alindi/4142210",
-      "summary": "İstanbul'da düzenlenen ve Anadolu Ajansının (AA) global iletişim ortağı olduğu Al Sharq Forum 2026 kapsamında \"BilAraby: Kendi Bilgisini Üreten Bir Bölge\" paneli düzenlendi.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 16:10 UTC"
-    },
-    {
       "title": "İstanbul'da midibüsün devrilmesi sonucu 5 kişi yaralandı",
       "image": "",
       "link": "https://www.trthaber.com/haber/turkiye/istanbulda-midibusun-devrilmesi-sonucu-5-kisi-yaralandi-964814.html",
@@ -353,24 +542,6 @@
       "published_at": "2026-11-29 16:07 UTC"
     },
     {
-      "title": "Filistin Sağlık Bakanlığı: İsrail, Batı Şeria'da yıl başından bu yana 26'sı çocuk 117 Filistinliyi öldürdü",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/dunya/filistin-saglik-bakanligi-israil-bati-seriada-yil-basindan-bu-yana-26si-cocuk-117-filistinliyi-oldurdu/4142205",
-      "summary": "Filistin Sağlık Bakanlığı, İsrail'in yıl başından bu yana işgal altındaki Batı Şeria'da 26'sı çocuk 117 Filistinliyi öldürdüğünü, Gazze Şeridi'nde ise ciddi ilaç sıkıntısına yol açtığını bildirdi.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 15:56 UTC"
-    },
-    {
-      "title": "İsviçre'de Savaş Malzemeleri Yasası'nda esneklik sağlayan düzenleme halk oylamasında kabul edildi",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/dunya/isvicrede-savas-malzemeleri-yasasinda-esneklik-saglayan-duzenleme-halk-oylamasinda-kabul-edildi/4142202",
-      "summary": "İsviçreli seçmenler, Savaş Malzemeleri Yasası'nda esneklik içeren girişimi yüzde 54,3 ile kabul etti.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 15:50 UTC"
-    },
-    {
       "title": "Pakistan, Mekke İttifakı toplantısı sonrası Suudi Arabistan'a asker gönderdi",
       "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/35db/live/d8984810-ec0b-11f1-99a1-253766e7ad8b.jpg",
       "link": "https://www.bbc.com/turkce/articles/cm9w9dwgyrv0o?at_medium=RSS&at_campaign=rss",
@@ -378,24 +549,6 @@
       "source": "BBC Türkçe",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-11-29 15:48 UTC"
-    },
-    {
-      "title": "Bakan Bolat'tan uyuşturucuyla mücadele mesajı",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/gundem/bakan-bolattan-uyusturucuyla-mucadele-mesaji-964813.html",
-      "summary": "Ticaret Bakanı Ömer Bolat, Türkiye'nin güvenliğini, milletin huzurunu ve gençlerin geleceğini tehdit eden hiçbir suç örgütüne geçit vermeyeceklerini belirtti.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 15:23 UTC"
-    },
-    {
-      "title": "İstanbul'da 'ekmek ve özgürlük' mitingine binlerce kişi katıldı",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4972/live/07df1530-ec08-11f1-a094-5fdc692f3e33.jpg",
-      "link": "https://www.bbc.com/turkce/articles/ckpqr5qznvpno?at_medium=RSS&at_campaign=rss",
-      "summary": "İstanbul'un Kartal ilçesinde 130'dan fazla kurum ve oluşumun çağrısıyla \"Yoksulluğa, yolsuzluğa ve emperyalist savaşa karşı adalet, ekmek ve özgürlük\" mitingi apıldı. Yoğun yağışa karşın, alanda binlerce kişi toplandı.",
-      "source": "BBC Türkçe",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 15:19 UTC"
     },
     {
       "title": "Hem 'sihirli' hem de öldüren ilk mantarı keşfeden öğrenci",
@@ -416,24 +569,6 @@
       "published_at": "2026-11-29 14:47 UTC"
     },
     {
-      "title": "İran: UAEA, saldırıları kınamadığı sürece nükleer tesislerde denetim talep edemez",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/dunya/iran-uaea-saldirilari-kinamadigi-surece-nukleer-tesislerde-denetim-talep-edemez-964812.html",
-      "summary": "İran Atom Enerjisi Kurumu Başkanı Muhammed İslami, Uluslararası Atom Enerjisi Ajansı'nın UAEA, İran'ın nükleer tesislerine yönelik saldırıları kınamadığı sürece, saldırıya uğrayan veya saldırı tehdidi altındaki tesislerde denetim talebinde bulunamayacağını söyledi.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 14:46 UTC"
-    },
-    {
-      "title": "TRT ortak yapımı \"Nils ve Uçan Kaz Bulutların Ötesinde\" filminin galası yapıldı",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-nils-ve-ucan-kaz-bulutlarin-otesinde-filminin-galasi-yapildi/4142134",
-      "summary": "TRT ortak yapımı animasyon sinema filmi \"Nils ve Uçan Kaz Bulutların Ötesinde\"nin galası Biletinial Torun Center Sinemaları'nda gerçekleştirildi.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 14:12 UTC"
-    },
-    {
       "title": "Switzerland votes to ease strict arms export rules",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
       "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
@@ -452,15 +587,6 @@
       "published_at": "2026-11-29 13:58 UTC"
     },
     {
-      "title": "Sıcaklıklar 6 ila 10 derece birden düşecek: 32 ile sarı kodlu uyarı",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/turkiye/sicakliklar-6-ila-10-derece-birden-dusecek-32-ile-sari-kodlu-uyari-964811.html",
-      "summary": "Hava sıcaklığı yarından itibaren yurt genelinde hissedilir derecede düşecek. Pazartesi günü 32 il için sarı kodlu uyarı yapılırken Doğu Anadolu Bölgesi'nde kar yağışının etkili olacağı belirtildi.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 13:58 UTC"
-    },
-    {
       "title": "TCMB'den \"Türkiye'de Makroekonomik Görünüm ve Para Politikası\" sunumu",
       "image": "https://geoim.bloomberght.com/l/2026/11/29/ver1795958044/3796012/jpg/320x180",
       "link": "https://www.bloomberght.com/tcmb-nin-turkiye-de-makroekonomik-gorunum-ve-para-politikasi-sunumu-paylasildi-3796012",
@@ -470,15 +596,6 @@
       "published_at": "2026-11-29 13:12 UTC"
     },
     {
-      "title": "Yemek siparişi alan kadını darbeden kurye tutuklandı",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/gundem/yemek-siparisi-alan-kadini-darbeden-kurye-tutuklandi-964810.html",
-      "summary": "Antalya Muratpaşa'da siparişi teslim etmek üzere geldiği adreste bir kadına saldıran kurye, çıkarıldığı mahkemece tutuklanarak cezaevine gönderildi. Gelişmeyi duyuran Adalet Bakanı Akın Gürlek, \"Kadına yönelik şiddetin hiçbir gerekçesi olamaz, müsamaha göstermeyeceğiz\" dedi.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 13:05 UTC"
-    },
-    {
       "title": "Son Dakika Haberleri: Altın fiyatları ne kadar? Merkez Bankası kararı altın fiyatlarını nasıl etkiler? - Uzmanpara",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZFBydmdrMm1qS0twZzZId24xMGNTbU11c2U5QmRDYVdQRU5ETzJSd21PWXEyVVlSTm9TOWkzQWhwX01lMWlQb09mQWxwTHY5ZnFoRDFoSzd0NUFOVklGZHVDUzU0LUt1OEROekZ2cVl5T3pfZmRxQXZXZXlYYlFoVnR1bmNtTVRiSm1mUERVVjk1ZUlIUVZ6ZktHQVM1bUNXR1hxaHd4NU42UmpuT0dSZDJJTnNKbG1WOVNraTBOQi1UMzVzdy03ZjQtYlRJMTZxX0o2eDlVMkhZcXRuX1FhQVE5ZElhU281MGp2cXhB?oc=5",
@@ -486,69 +603,6 @@
       "source": "Google News - Ekonomi",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-11-29 12:56 UTC"
-    },
-    {
-      "title": "Yapay zeka destekli yerli insansız market kuruldu",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/bilim-teknoloji/yapay-zeka-destekli-yerli-insansiz-market-kuruldu-964809.html",
-      "summary": "Erzurum Teknik Üniversitesi'nde ETÜ yerli yazılım ve yapay zeka algoritmalarıyla geliştirilen insansız markette, kullanıcılar karekodla giriş yaparak 7 gün 24 saat kasiyersiz alışveriş yapabiliyor.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 12:45 UTC"
-    },
-    {
-      "title": "Çanakkale'de fırtına sebebiyle feribot seferleri yapılamayacak",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/turkiye/canakkalede-firtina-sebebiyle-feribot-seferleri-yapilamayacak-964808.html",
-      "summary": "Çanakkale'de yarın etkili olması beklenen fırtına nedeniyle KabatepeGökçeada ve GeyikliBozcaada hatlarında planlanan karşılıklı feribot seferleri iptal edildi.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 12:27 UTC"
-    },
-    {
-      "title": "Gazze Eğitim Bakanlığı: İsrail'in kasım ayındaki saldırılarında 17 öğrenci hayatını kaybetti",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/dunya/gazze-egitim-bakanligi-israilin-kasim-ayindaki-saldirilarinda-17-ogrenci-hayatini-kaybetti-964806.html",
-      "summary": "Gazze Şeridi'ndeki Eğitim Bakanlığı, İsrail'in Gazze Şeridi'ne kasım ayı boyunca düzenlediği saldırılarda yaşamını yitiren öğrencilerin sayısının 17'ye yükseldiğini bildirdi.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 12:23 UTC"
-    },
-    {
-      "title": "Çatalca'da sel felaketi: Araçlar suya gömüldü, çok sayıda kişi botlarla kurtarıldı",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/turkiye/catalcada-sel-felaketi-araclar-suya-gomuldu-cok-sayida-kisi-botlarla-kurtarildi-964807.html",
-      "summary": "İstanbul Çatalca'da etkili olan sel nedeniyle bölgede bulunan dere taştı. Karamandere'de bulunan Karatepe Çıkmazı sokak ve çevresi su altında kaldı. Taşkın nedeniyle dereye yakın bir noktada park halinde bulunan araçlar suya gömüldü. Mahsur kalan 66 kişi ekipler tarafından kurtarıldı.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 12:22 UTC"
-    },
-    {
-      "title": "Yapay Zeka ve İletişim Forumu düzenlenecek",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/gundem/yapay-zeka-ve-iletisim-forumu-duzenlenecek-964805.html",
-      "summary": "İletişim Başkanlığı yapay zeka teknolojilerinin iletişim ve bilgi güvenliği üzerindeki etkilerini değerlendirmek,güvenilir bilgi kaynaklarının güçlendirilmesine katkı sunmak ve dijital dönüşüm sürecinin beraberinde getirdiği fırsatlar ile risklere yönelik bütüncül bir yaklaşım geliştirmek amacıyla \"Yapay Zeka ve İletişim Forumu\"nu gerçekleştirecek.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 12:18 UTC"
-    },
-    {
-      "title": "İşgalci İsrailliler, Batı Şeria'da İspanyol gazeteciye saldırdı",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/dunya/isgalci-israilliler-bati-seriada-ispanyol-gazeteciye-saldirdi-964804.html",
-      "summary": "İşgalci İsraillilerin, Batı Şeria'da İspanyol gazeteci Laura de Chiclana'ya saldırdığı anların görüntüleri yayımlandı.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-29 12:00 UTC"
-    },
-    {
-      "title": "TCMB Başkanı Karahan: Makroekonomik temellerimiz sağlam, TL talebi güçlü şekilde devam ediyor - TRT Haber",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZlVzUmlNbllQUUc4NERWZFlOUFBTYzQzMjJJTEtrZk0zMl9wRGY1RzNmRl85X2Zwako2Nm9fUVBwLTR1WGJHWGtHQml1Nmp6b09GY1N1XzU1YzJrUUozV3JmVXFNWjctMVpYcGRDR1VXWVJnVnZ4Wm52NnQxRDdnd1pvZU0xQ3JET1RoMFRtQzZ5aDdNek56WHFZbjV4NktlS190dGpyMzJISjZQaXViVzB3bkVFZzBfNjYwcERqdWszczU4VkFkTjZvZEI5eUF4UW8wUGExTFNlQQ?oc=5",
-      "summary": "TCMB Başkanı Karahan: Makroekonomik temellerimiz sağlam, TL talebi güçlü şekilde devam ediyor TRT Haber",
-      "source": "Google News - Ekonomi",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-11-29 11:51 UTC"
     },
     {
       "title": "Maliye'den vergi alacaklarının taksitlendirilmesi için faiz indirimi",
@@ -576,15 +630,6 @@
       "source": "BBC World",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-11-29 10:50 UTC"
-    },
-    {
-      "title": "TCMB Başkanı Karahan açıklama yaptı: Merkez Bankası rezervleri neden geriliyor? - BirGün Gazetesi",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNald1aXg4V2Z0c2s0VU50cDNndkVuOXMzS09oNms4cHdHWlhWek1TRWw0MXFsNTFHb2tGdE5OYXJzRDl6YWN3bHI3c3dxMkluYnIzTFFlbzJyaEFYd1pJakR3cl9KVVZjRE1GSzJyVEcxSkhHbnZaQjFmeFdQZ1BkVFhQbU0weGtRaER1SE1sYXRwTW9RdVhYWE5zOGdkOEVUa1hqNWg5Y0UwLUhkNl83YUNHNA?oc=5",
-      "summary": "TCMB Başkanı Karahan açıklama yaptı: Merkez Bankası rezervleri neden geriliyor? BirGün Gazetesi",
-      "source": "Google News - Ekonomi",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-11-29 10:26 UTC"
     },
     {
       "title": "TCMB Başkanı Karahan'dan Türk lirası talebine destek vurgusu",
@@ -749,15 +794,6 @@
       "published_at": "2026-11-29 02:00 UTC"
     },
     {
-      "title": "(ISTE) Market Performance Analysis (ISTE:CA) - Stock Traders Daily",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeVZJTzc1QUFZVGp6cllWN2h1RnpoWmVNVXNRUTRmRlB6dk5jdjE5RmJ3WGczdlRHNy1ubF92N3NZV05mSnVhYmVWMElWRUFYUHkzMFNya2hCYzFoTHRQWEk3QWhFM0VmLVg1S2w5bWdiWUhJSnpWei1wRk02UzFDQllPTzdRbnkzZHViX29nTE1rYkd4?oc=5",
-      "summary": "(ISTE) Market Performance Analysis (ISTE:CA) Stock Traders Daily",
-      "source": "Google News - Küresel Piyasalar",
-      "category": "Piyasalar",
-      "published_at": "2026-11-29 00:07 UTC"
-    },
-    {
       "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
       "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
@@ -776,24 +812,6 @@
       "published_at": "2026-11-28 21:00 UTC"
     },
     {
-      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ab/live/08daa260-eb3b-11f1-b514-bbaea63b50f5.png",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
-      "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
-      "source": "BBC World",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-28 20:57 UTC"
-    },
-    {
-      "title": "TCMB Başkanı Karahan'dan Londra'da dezenflasyon mesajı",
-      "image": "https://geoim.bloomberght.com/l/2026/11/28/ver1795899108/3796001/jpg/320x180",
-      "link": "https://www.bloomberght.com/tcmb-baskani-karahan-dan-londra-da-dezenflasyon-mesaji-3796001",
-      "summary": "TCMB Başkanı Fatih Karahan, Londra'da yaptığı konuşmada, jeopolitik gelişmelerin enflasyon üzerinde yukarı yönlü baskı oluşturduğunu ancak sıkı para politikasının etkisiyle enflasyonun ana eğiliminde gerileme kaydedildiğini belirtti.",
-      "source": "Bloomberg HT",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-11-28 20:49 UTC"
-    },
-    {
       "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg",
       "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
@@ -801,6 +819,15 @@
       "source": "BBC World",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-11-28 19:54 UTC"
+    },
+    {
+      "title": "Mediterranean Rearmament: Greece to Build IDV 8×8 Trucks for PULS Rockets as Morocco Mobilises $2.2 Billion for Defence Industry - Envanter Medya",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcjU4QXVZSFhOSjIybXg5bU9EbFZjd0hBanp3cVh0RUpXanBjRW1ONncwRXBKT0RWUTB6NTFSd2ZfbkxiR3hLQm0yMjgxeUJ4NXE3TWZHbDIwdXF4cGlXTXV4YmNQUUo4RHFhLWJ3UG93SVRzTHJjcmVqN09vZnZ5dVZGRXlIc0FVQjU0?oc=5",
+      "summary": "Mediterranean Rearmament: Greece to Build IDV 8×8 Trucks for PULS Rockets as Morocco Mobilises $2.2 Billion for Defence Industry Envanter Medya",
+      "source": "Google News - Küresel Teknoloji",
+      "category": "Teknoloji ve Bilim",
+      "published_at": "2026-11-28 19:28 UTC"
     },
     {
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
@@ -830,15 +857,6 @@
       "published_at": "2026-11-28 13:02 UTC"
     },
     {
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
-      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "source": "BBC World",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-28 11:35 UTC"
-    },
-    {
       "title": "Borsa, altın, dolar ve petrolde hareketli hafta - Habertürk",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRk5mTk9GakhCZGdGSDJBQ0R5TnBwaGZYSzEwcUg3Nng1UHBqWTl1TzNMSlpLTVpZLURIdFZicWZ4dlJNd1ktaHNoNTFwem1kTXhSdWdnMUVObHVyOW84M3MyMlhuVEZYUVlGMi1XOW1PS3RQNzBiaS0tS1IwMl9Tek1hY3VSWE8waVNoVFJ3QVE?oc=5",
@@ -855,15 +873,6 @@
       "source": "BBC Türkçe",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-11-28 11:27 UTC"
-    },
-    {
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-      "source": "BBC World",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-11-28 10:34 UTC"
     },
     {
       "title": "Bu hafta en çok hangi yatırım aracı kazandırdı? Altın, borsa ve dövizde haftanın bilançosu - İstanbul Ticaret Gazetesi",
@@ -891,15 +900,6 @@
       "source": "BBC Türkçe",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-11-28 08:26 UTC"
-    },
-    {
-      "title": "Bu hafta hangi yatırım aracı kazandırdı? Altın, dolar, borsa ve fonlarda haftalık tablo - Cumhuriyet",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS2lUdEZwbldNVEd3SXQ3NWJjM29LOHZVMkhnV0NiaHNhZ3hVRGJnNy03TjB3VnZTY1BnajZ0OHpDSVhXV0JydGVtQUZGYXE1Smo0R1l2QVVtbW9Na2hWWEx6X251YXNmZXdkRnhrUnZuWFoyNHVwbnVlZXVvUzY4cEFRYWZkWWtiSHBwbE5wT3dCSmRZak9kWUtxMXl1Y1lTS3RWMTRXLWxmd0IxbmY2TGJQYmFJbTlyR2lnTXI3bndnZkttSi1GWUFn?oc=5",
-      "summary": "Bu hafta hangi yatırım aracı kazandırdı? Altın, dolar, borsa ve fonlarda haftalık tablo Cumhuriyet",
-      "source": "Google News - Piyasalar",
-      "category": "Piyasalar",
-      "published_at": "2026-11-28 08:10 UTC"
     }
   ]
 }
