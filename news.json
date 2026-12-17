@@ -1,14 +1,599 @@
 {
-  "updated_at": "2026-12-16 18:39 UTC",
+  "updated_at": "2026-12-17 00:44 UTC",
   "items": [
     {
-      "title": "Suudi Arabistan'ın Cazan kentinde erken uyarı sistemi devreye girdi",
+      "title": "Çinli oyun şirketleri 'para ve zırh' toplamaları için Afrikalı gençleri çalıştırıyor",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png",
+      "link": "https://www.bbc.com/turkce/articles/c8vg22r0411ro?at_medium=RSS&at_campaign=rss",
+      "summary": "Son yıllarda Afrika genelinde çevrimiçi oyunların popülerliği hızla arttı. Artık bu oyunlar para kazanmanın da bir yolu haline geliyor. Ancak Afrika'daki bazı işletmelerde oyun sektöründeki sömürüyü yansıtan uygulamalara rastlanıyor.",
+      "source": "BBC Türkçe",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-17 00:27 UTC"
+    },
+    {
+      "title": "Israeli attack on UN troops raises questions over Syria mission",
       "image": "",
-      "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-cazan-kentinde-erken-uyari-sistemi-devreye-girdi/4161877",
-      "summary": "Yemen'deki İran destekli Husilerin hedefindeki Suudi Arabistan'ın güneybatısında bulunan Cazan kentinde saldırı tehdidine karşı erken uyarı sistemi devreye alındı.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+      "summary": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-17 00:24 UTC"
+    },
+    {
+      "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
+      "summary": "Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-17 00:24 UTC"
+    },
+    {
+      "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+      "summary": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-17 00:21 UTC"
+    },
+    {
+      "title": "Erdoğan-Trump görüşmesinden sonra F-35 süreci nasıl ilerleyecek?",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b71f/live/d201b160-f98c-11f1-9271-195d8410df2e.jpg",
+      "link": "https://www.bbc.com/turkce/articles/ckyvdrvlj5plo?at_medium=RSS&at_campaign=rss",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın ABD dönüşünde yaptığı açıklamalar, Ankara-Washington-Moskova hattında uzun süredir devam eden diplomatik görüşmelerin geldiği aşamayı göstermesi açısından önemli oldu. Peki süreç nasıl işleyecek, ABD yönetiminin hangi adımları atması bekleniyor?",
+      "source": "BBC Türkçe",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-17 00:10 UTC"
+    },
+    {
+      "title": "'Made in EU' süreci bitmedi: Türkiye lehine son dakika değişikliği olur mu?",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9425/live/a70bf410-f97e-11f1-be5f-ddde268a644a.jpg",
+      "link": "https://www.bbc.com/turkce/articles/ckx28qv33z8qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Avrupa Birliği'nin (AB) sanayi politikasını belirgin şekilde değiştirecek Sanayi Hızlandırma Yasası (IAA) ve onun odağındaki \"Made in EU\" konusunda son viraja yaklaşılıyor. Gelinen aşamada bu yasadan doğrudan etkilenecek Türkiye açısından tablo oldukça olumsuz.",
+      "source": "BBC Türkçe",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-17 00:10 UTC"
+    },
+    {
+      "title": "Another miserable night in Gaza",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+      "summary": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-17 00:07 UTC"
+    },
+    {
+      "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+      "summary": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-17 00:00 UTC"
+    },
+    {
+      "title": "Philippine Senate set to vote in impeachment trial of VP Sara Duterte",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+      "summary": "Sara Duterte is accused of amassing unexplained wealth, and a conviction could end her hopes of becoming president.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 23:58 UTC"
+    },
+    {
+      "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+      "summary": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 23:57 UTC"
+    },
+    {
+      "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+      "summary": "Bamako says the Chinese nationals working at mines in the country were targeted by outlaw groups.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 23:52 UTC"
+    },
+    {
+      "title": "Gazze'de sağanak ve sel nedeniyle yerinden edilmiş Filistinlilere ait yüzlerce çadır su altında kaldı",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/gazzede-saganak-ve-sel-nedeniyle-yerinden-edilmis-filistinlilere-ait-yuzlerce-cadir-su-altinda-kaldi/4162075",
+      "summary": "İsrail ablukası altındaki Gazze Şeridi'nde etkili olan şiddetli yağış ve sel nedeniyle yerinden edilmiş Filistinlilerin kaldığı yüzlerce çadırın su altında kaldığı, onlarca çadırın ise sel sularına kapıldığı bildirildi.",
       "source": "Anadolu Ajansı",
       "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 18:34 UTC"
+      "published_at": "2026-12-16 23:43 UTC"
+    },
+    {
+      "title": "AB yönetimi, Trump'ın Zelenskiy'nin barış istemediği yönündeki iddiasına karşı çıktı",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/ab-yonetimi-trumpin-zelenskiynin-baris-istemedigi-yonundeki-iddiasina-karsi-cikti/4162074",
+      "summary": "Avrupa Birliği (AB) yönetimi, ABD Başkanı Donald Trump'ın Ukrayna Devlet Başkanı Volodimir Zelenskiy'nin savaşı sona erdirmek için anlaşma yapmak istemediği yönündeki iddiasına karşı çıkarak Ukrayna'ya desteğini yineledi.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 23:42 UTC"
+    },
+    {
+      "title": "Avrupa Merkez Bankası'nın yeni başkanı De Cos oldu - NTV Haber",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ0VmMEtMMm9FRkVGOVh0LUJDd3VSMDJHTTVIMms2MnRrNXI1OVFyNDE1RHhNSDBocXFud28tOHlxeFNiZmFMYm1NQ1k2OGdERkMwS01vWG1XaTRFSWM2REk3VTRDUjZxMmY4cHUyX1JOTWNtNENBY29TcE00R2h2VWhrOGVwMXEzWnI4SVlzTFlGQQ?oc=5",
+      "summary": "Avrupa Merkez Bankası'nın yeni başkanı De Cos oldu NTV Haber",
+      "source": "Google News - Ekonomi",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-12-16 23:11 UTC"
+    },
+    {
+      "title": "BM Genel Kurulu, Filistin'in kendi kaderini tayin etme hakkını 9'a karşı 163 oyla kabul etti",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/bm-genel-kurulu-filistinin-kendi-kaderini-tayin-etme-hakkini-9a-karsi-163-oyla-kabul-etti/4162061",
+      "summary": "Birleşmiş Milletler (BM) Genel Kurulu, Filistin halkının kendi kaderini tayin etme, bağımsız olma ve kendi vatanında İsrail işgalinden uzak, özgür bir şekilde yaşama hakkıyla ilgili karar tasarısını 9'a karşı 163 oyla kabul etti.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 22:49 UTC"
+    },
+    {
+      "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+      "summary": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme's original intent.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 22:38 UTC"
+    },
+    {
+      "title": "BM Genel Kurulu, Filistin'in kendi kaderini tayin etme hakkını kabul etti",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/dunya/bm-genel-kurulu-filistinin-kendi-kaderini-tayin-etme-hakkini-kabul-etti-966850.html",
+      "summary": "Birleşmiş Milletler BM Genel Kurulu, Filistin halkının kendi kaderini tayin etme, bağımsız olma ve kendi vatanında İsrail işgalinden uzak, özgür bir şekilde yaşama hakkıyla ilgili karar tasarısını 9'a karşı 163 oyla kabul etti.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 22:37 UTC"
+    },
+    {
+      "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+      "summary": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 22:32 UTC"
+    },
+    {
+      "title": "Avrupa Merkez Bankası'nın yeni başkanı Pablo Hernandez de Cos oldu - Foreks.com",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPd3JaMkllcGkyU1h3RGxXZFd0cUFrU2NOalhXVHFiSjNmcXJJNUZ2WVNpdE5FZUoyaDRuZkxBRWc5Mk9OTU5QdV9mR2NlZ3JBZmU0U05QbVJsQzQySFRxVmJVT29Fb3BxbkpWUlJfOTZDeGREUEx3T2ZyZFZENDRDYS04UFZfdU5tQ29iamhPMzVGcnlqNmdFSFA1WTNCeEpaaHI2eTZnVjNkY1M2YzdMVF9fYkRkcGp4cDk4cEdGYkw3TnhMVmxVdUFZa1JOdkh1M0VkMUFfbHU1U2MwNEhadA?oc=5",
+      "summary": "Avrupa Merkez Bankası'nın yeni başkanı Pablo Hernandez de Cos oldu Foreks.com",
+      "source": "Google News - Ekonomi",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-12-16 22:15 UTC"
+    },
+    {
+      "title": "Latvian security guard jailed for spying for Russia",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5278/live/b9e8a270-f98a-11f1-b462-6bbda1ac84cb.png",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+      "source": "BBC World",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 22:15 UTC"
+    },
+    {
+      "title": "Merkez Bankası reeskont ve avans faiz oranlarını belirledi - Foreks.com",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdFJtUUtBMWRJRlFFNWFadkZGT0NfTUJxYVpIVzBDTkEwOTdMWnlfMUVndl9jYlpRV2RJS0cxMzRFaUVhS19IY1JFVC1mNlRLazl2bThCZXdMdUl4ODBzOWU2a3pXTGFZajFBSDlBVE9pdXFUSkg5c21ZelRQcUJxNVhlVUJjTW1xeVFzUDNlRDl2emVCMWtjVHUzcVh3X2Nvd2ZtVktKUUdoRmw1Sk9sdDdXdGk4c2h5WmRPblVLQWNaaGFwUDNmSlVzRjRVVms2NG9VQnh3?oc=5",
+      "summary": "Merkez Bankası reeskont ve avans faiz oranlarını belirledi Foreks.com",
+      "source": "Google News - Ekonomi",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-12-16 22:06 UTC"
+    },
+    {
+      "title": "Google, 1 milyar dolarlık uzlaşma kapsamında, çocuklara yapay zekasız arama seçeneği sunacak",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/turkiye/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak-966849.html",
+      "summary": "Google, \"13 yaşından küçük çocuklar için Gemini sohbet robotunu ve yapay zeka destekli arama özelliklerini, ebeveynlerin onayını almadan varsayılan olarak etkinleştirdiği\" yönündeki iddiaları çözüme kavuşturmak üzere 1 milyar dolar ödemeyi kabul etti.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 21:52 UTC"
+    },
+    {
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "source": "BBC World",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 21:50 UTC"
+    },
+    {
+      "title": "Google agrees to $1bn settlement over AI use in schools",
+      "image": "",
+      "link": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+      "summary": "US regulator hails deal as a victory for parental control over how children interact with new technologies.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 21:48 UTC"
+    },
+    {
+      "title": "İsrail'de yeni hükümetten işgal altındaki Batı Şeria'da 3 bin 104 yasa dışı konut inşasına onay",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/dunya/israilde-yeni-hukumetten-isgal-altindaki-bati-seriada-3-bin-104-yasa-disi-konut-insasina-onay-966848.html",
+      "summary": "İşgalci İsrail'de Gadi Eisenkot liderliğindeki yeni hükümet, işgal altındaki Batı Şeria'da 3 bin 104 konuttan oluşan ilk büyük kapsamlı yasa dışı yerleşim planını onayladı.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 21:47 UTC"
+    },
+    {
+      "title": "Katil İsrail ordusu Cenin Mülteci Kampı arazilerinin 93 dönümüne el koydu",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/dunya/katil-israil-ordusu-cenin-multeci-kampi-arazilerinin-93-donumune-el-koydu-966847.html",
+      "summary": "Katil İsrail ordusu, işgal altındaki Batı Şeria'nın kuzeyinde yer alan Cenin kenti ve mülteci kampı arazilerinden 93 dönümlük alana \"askeri amaçlar\" gerekçesiyle el konulduğunu bildiren bir emir yayımladı.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 21:45 UTC"
+    },
+    {
+      "title": "Vincenzo Italiano'dan taraftarlara çağrı: Siz bizim için çok önemlisiniz",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/spor/vincenzo-italianodan-taraftarlara-cagri-siz-bizim-icin-cok-onemlisiniz/4162041",
+      "summary": "Beşiktaş Teknik Direktörü Vincenzo Italiano, Çaykur Rizespor karşılaşmasında taraftarların desteğini beklediğini belirtti.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 21:35 UTC"
+    },
+    {
+      "title": "Merkez Bankası reeskont ve avans faiz oranlarını yeniden belirledi - Nefes Gazetesi",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZUpHcVdqU19Tb3Y3M001QWJTVmRaUjNNTnhxSm95MDRTanNOdnZaV3hmVXBWT1FNSmhZNlVaTGF1dTdZLWVuNHBZcFVXeGpMVWFBX1NweHliM1NVcFJuUlNYSkRGZWpJQkxnV3pmZUJqemc2ZzF3Ri1SWkQ5eWJWTmh6QlRKMjI5N1MtQ0VnWkRoSl9uQ3NuX215TlB0TXc?oc=5",
+      "summary": "Merkez Bankası reeskont ve avans faiz oranlarını yeniden belirledi Nefes Gazetesi",
+      "source": "Google News - Ekonomi",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-12-16 21:23 UTC"
+    },
+    {
+      "title": "Merkez Bankası reeskont ve avans faiz oranlarını düşürdü - T24",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYVdYSjVkaHFFVmdZdFJoQkx0R2FBMzJENWJieGJrOWs3OER3ZzFsRTk5VmF5aWlWSmpDdURQYzN3Tk9NT3dMTFk3X28zOW1aRUU4MWlSU1JmVWM5YTFNWUh3ZW9YNlBMTmVBUmktekx5NXVPWEZiNUc1UGNDaDhBaHBPWEJwbEwzLXdibk1iZnFpQVZjVk9OSjNvY0hRUGVNQndoUktoZnV2SGZJeWI5UHJTaHMzS1ltalE?oc=5",
+      "summary": "Merkez Bankası reeskont ve avans faiz oranlarını düşürdü T24",
+      "source": "Google News - Ekonomi",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-12-16 21:22 UTC"
+    },
+    {
+      "title": "Algoritmalar aynı ürün için farklı kullanıcılara farklı fiyatlar sunabiliyor",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/algoritmalar-ayni-urun-icin-farkli-kullanicilara-farkli-fiyatlar-sunabiliyor-/4162035",
+      "summary": "Dijital platformlarda aynı ürün veya hizmetin farklı kullanıcılara farklı fiyatlarla sunulması, kişisel verilerin kullanımı ve tüketiciler arasında fiyat ayrımcılığı yapılması tartışmalarını gündeme getiriyor.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 21:16 UTC"
+    },
+    {
+      "title": "Resmi Gazete'de bugün (17.12.2026)",
+      "image": "https://geoim.bloomberght.com/l/2026/12/17/ver1797455909/3797963/jpg/320x180",
+      "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-17122026-3797963",
+      "summary": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
+      "source": "Bloomberg HT",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-12-16 21:15 UTC"
+    },
+    {
+      "title": "Borsa İstanbul'da gün sonu: BIST 100 endeksi yüzde 1,73 geriledi - EKOTÜRK",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLMVlORllTTDZ3SlJGM0tFLWg1dlF3RDA5OXd0d2ZmRWc0SG5HYkxPdEdBM19WdmtXYUVnU01wSkU2Z2tkZGl6dlNBMA?oc=5",
+      "summary": "Borsa İstanbul'da gün sonu: BIST 100 endeksi yüzde 1,73 geriledi EKOTÜRK",
+      "source": "Google News - Piyasalar",
+      "category": "Piyasalar",
+      "published_at": "2026-12-16 21:14 UTC"
+    },
+    {
+      "title": "Merkez Bankası reeskont ve avans faiz oranlarını yeniden belirledi - Sözcü Gazetesi",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xcW5Ecm9RYjZ4R2ttRWZSNXJLLXFCbWJpWWFIejNwTjlWa0dZdXpuc2x0cUpEbm85WkpFZ0VqV3FXTi1zVXhxLTFQemlGbUlNc29wYnRDVkVKYjV2WUVJSmFJV1RCZ2ZBb290TkxlMU9jT3ZtMUxNR2RMUWM?oc=5",
+      "summary": "Merkez Bankası reeskont ve avans faiz oranlarını yeniden belirledi Sözcü Gazetesi",
+      "source": "Google News - Ekonomi",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-12-16 21:13 UTC"
+    },
+    {
+      "title": "TCMB, reeskont ve avans faiz oranlarını düşürdü",
+      "image": "https://geoim.bloomberght.com/l/2026/12/17/ver1797455494/3797962/jpg/320x180",
+      "link": "https://www.bloomberght.com/tcmb-reeskont-ve-avans-faiz-oranlarini-dusurdu-3797962",
+      "summary": "TCMB, reeskont işlemlerinde uygulanan yıllık iskonto faizini yüzde 36,75'e, avans faizini ise yüzde 37,75'e düşürdü.",
+      "source": "Bloomberg HT",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-12-16 21:11 UTC"
+    },
+    {
+      "title": "Ukrayna Devlet Başkanı Zelenskiy, Putin'in Moskova'da görüşme davetini reddetti",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/ukrayna-devlet-baskani-zelenskiy-putinin-moskovada-gorusme-davetini-reddetti/4162032",
+      "summary": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, Rusya Devlet Başkanı Vladimir Putin'in barış müzakereleri için ülkesinin başkenti Moskova'da görüşme davetini kabul etmedi.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 21:10 UTC"
+    },
+    {
+      "title": "Suriye'nin güneyindeki İsrail saldırısında dört BM barış gücü askeri öldürüldü",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/be25/live/31d26810-f987-11f1-8ec8-a5714a53bc30.jpg",
+      "link": "https://www.bbc.com/turkce/articles/ck62py2en2plo?at_medium=RSS&at_campaign=rss",
+      "summary": "Birleşmiş Milletler (BM) Genel Sekreteri Antonio Guterres, Suriye'nin güneyindeki Golan Tepeleri'nde görev yapan Nepal vatandaşı BM barış gücü askerlerinin, bulundukları mevziye İsrail topçusunun ateş açması sonucu hayatını kaybettiğini açıkladı.",
+      "source": "BBC Türkçe",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 21:07 UTC"
+    },
+    {
+      "title": "Google, çocuklara izinsiz Gemini açtığı iddiaları için 1 milyar dolar ödeyecek",
+      "image": "https://geoim.bloomberght.com/l/2026/12/17/ver1797455227/3797961/jpg/320x180",
+      "link": "https://www.bloomberght.com/google-cocuklara-izinsiz-gemini-actigi-iddialari-icin-1-milyar-dolar-odeyecek-3797961",
+      "summary": "Google, 13 yaşından küçük çocuklar için Gemini ve yapay zeka destekli arama özelliklerini ebeveyn onayı olmadan etkinleştirdiği iddiaları kapsamında FTC ile uzlaşarak 1 milyar dolar ödemeyi kabul etti. Şirket, ebeveynlere ve okullara yapay zeka özelliklerini kapatma seçeneği de sunacak.",
+      "source": "Bloomberg HT",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-12-16 21:05 UTC"
+    },
+    {
+      "title": "Merkez Bankası reeskont ve avans faizlerini indirdi - Ekonomim",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNy1QZXRxVWJZX2o3b29vMF84ZmtKR3lhU1Y3S0hUWjB3eVhBSG1vR2RGR1Y2STItMXRpYUVZT1MxZ2hLcmstSEQ0WUp0VnJUS0d3N1BpSWhCTzBfTjBvOFdwbWVzVEVOdE5GdjFGTUNIV1NTMnlZRW5LdmNFTDJpZVNsUHBqYkg0SXRuMTJmZ2JNck9YUTdpTjBxdk9VM1pkUzRJVnBqZFZoUndzX1EtLUg1MA?oc=5",
+      "summary": "Merkez Bankası reeskont ve avans faizlerini indirdi Ekonomim",
+      "source": "Google News - Ekonomi",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-12-16 21:04 UTC"
+    },
+    {
+      "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+      "summary": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 21:04 UTC"
+    },
+    {
+      "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+      "summary": "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 20:59 UTC"
+    },
+    {
+      "title": "Prens Harry'nin ailesiyle birlikte sarayda bir gece kalma talebi reddedildi",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/dunya/prens-harrynin-ailesiyle-birlikte-sarayda-bir-gece-kalma-talebi-reddedildi-966846.html",
+      "summary": "Londra'yı ziyaret eden İngiltere Kralı 3. Charles'ın küçük oğlu Prens Harry, eşi Meghan Markle ve çocuklarının Kraliyet ailesine ait saraylardan birinde bir gece kalma talebinin reddedildiği belirtild",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 20:53 UTC"
+    },
+    {
+      "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
+      "summary": "Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 20:50 UTC"
+    },
+    {
+      "title": "Irak Başbakanı Zeydi'den orduya Ketaib Hizbullah'ın bulunduğu bölgeye ilerleme talimatı",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydiden-orduya-ketaib-hizbullahin-bulundugu-bolgeye-ilerleme-talimati/4162012",
+      "summary": "Irak Başbakanı Ali ez-Zeydi, orduya Ketaib Hizbullah'ın faaliyet gösterdiği ve petrol sahalarına sahip tartışmalı Curf en-Nasr bölgesine ilerleme talimatı verdi.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 20:49 UTC"
+    },
+    {
+      "title": "Yılmaz: Emeklilere yönelik iyileştirmeleri yeterli bulmuyoruz",
+      "image": "https://geoim.bloomberght.com/l/2026/12/16/ver1797454038/3797960/jpg/320x180",
+      "link": "https://www.bloomberght.com/yilmaz-emeklilere-yonelik-iyilestirmeleri-yeterli-bulmuyoruz-3797960",
+      "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, emeklilere yönelik iyileştirmeleri yeterli bulmadıklarını ve çalışmaların sürdüğünü açıkladı. Yılmaz, bütçede oluşan mali alanı üretimi desteklemek ve emekliler başta olmak üzere geniş toplumsal kesimlerin refahını artırmak için değerlendireceklerini söyledi.",
+      "source": "Bloomberg HT",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-12-16 20:46 UTC"
+    },
+    {
+      "title": "Türkiye, İsrail'in Suriye'deki BM saldırısının uluslararası hukuku hiçe sayan bir örnek olduğunu bildirdi",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/gundem/turkiye-israilin-suriyedeki-bm-saldirisinin-uluslararasi-hukuku-hice-sayan-bir-ornek-oldugunu-bildirdi/4162007",
+      "summary": "Dışişleri Bakanlığı, İsrail'in Suriye'deki Birleşmiş Milletler Ateşkes Gözlem Gücü'ne (UNDOF) ait yerleşkeyi hedef alan saldırısının, İsrail’in uluslararası hukuku hiçe sayan eylemlerinin yeni bir örneği olduğunu belirtti.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 20:46 UTC"
+    },
+    {
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "source": "BBC World",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 20:46 UTC"
+    },
+    {
+      "title": "Dışişleri'nden işgalci İsrail'e tepki",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/gundem/disislerinden-isgalci-israile-tepki-966845.html",
+      "summary": "Dışişleri Bakanlığı, Suriyede BM yerleşkesine ait gözlem noktasını hedef alan saldırının İsrailin uluslararası hukuku hiçe sayan eylemlerinin yeni bir örneği olduğunu açıkladı.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 20:44 UTC"
+    },
+    {
+      "title": "İsrail'de yeni hükümetten işgal altındaki Batı Şeria'da 3 bin 104 yasa dışı konut inşasına onay",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/israilde-yeni-hukumetten-isgal-altindaki-bati-seriada-3-bin-104-yasa-disi-konut-insasina-onay/4161997",
+      "summary": "İsrail'de Gadi Eisenkot liderliğindeki yeni hükümet, işgal altındaki Batı Şeria'da 3 bin 104 konuttan oluşan ilk büyük kapsamlı yasa dışı yerleşim planını onayladı.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 20:39 UTC"
+    },
+    {
+      "title": "Alaska says no criminality in same-name US Senate race investigation",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
+      "summary": "Critics accuse Democrats of recruiting candidate with same name as Republican; officials say no evidence laws broken.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 20:35 UTC"
+    },
+    {
+      "title": "Cumhurbaşkanlığının 2027 bütçesi kabul edildi",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/gundem/cumhurbaskanliginin-2027-butcesi-kabul-edildi-966844.html",
+      "summary": "Cumhurbaşkanlığı ile bağlı ve ilgili kurumların 2027 yılı bütçe teklifleri ve 2025 yılı kesin hesapları TBMM Genel Kurulunda oylanarak kabul edildi.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 20:34 UTC"
+    },
+    {
+      "title": "Birçok ilde eğitime kar molası",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-966843.html",
+      "summary": "Yoğun kar yağışı ve soğuk hava nedeniyle birçok ilde eğitim öğretime bugün ara verildi.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 20:11 UTC"
+    },
+    {
+      "title": "Arap Koalisyonu: Suudi Arabistan'daki elektrik üretim santraline Husiler saldırdı",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/dunya/arap-koalisyonu-suudi-arabistandaki-elektrik-uretim-santraline-husiler-saldirdi-966842.html",
+      "summary": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, Yemen'deki İran destekli Husilerin Suudi Arabistan'ın güneybatısındaki Cazan kentinde bulunan elektrik üretim santraline saldırı düzenlediğini bildirdi.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 20:09 UTC"
+    },
+    {
+      "title": "Bessent: Fed her zaman aynı politika aracına başvurmamalı",
+      "image": "https://geoim.bloomberght.com/l/2026/12/16/ver1797451768/3797959/jpg/320x180",
+      "link": "https://www.bloomberght.com/bessent-fed-her-zaman-ayni-politika-aracina-basvurmamali-3797959",
+      "summary": "ABD Hazine Bakanı Scott Bessent, Fed'in her zaman aynı politika aracına başvurmaması gerektiğini belirterek aşırı sıkılaştırmadan kaçınmasını umduğunu söyledi.",
+      "source": "Bloomberg HT",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-12-16 20:08 UTC"
+    },
+    {
+      "title": "Bazı il ve ilçelerde eğitime kar engeli",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/gundem/bazi-il-ve-ilcelerde-egitime-kar-engeli/4161968",
+      "summary": "Kar yağışı nedeniyle bazı il ve ilçelerde eğitime bir gün ara verildi.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 20:08 UTC"
+    },
+    {
+      "title": "ABD'de STK'lerden İsrail'in alıkoyduğu Filistinli doktor Ebu Safiyye'nin serbest bırakılması çağrısı",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/abdde-stklerden-israilin-alikoydugu-filistinli-doktor-ebu-safiyyenin-serbest-birakilmasi-cagrisi/4161963",
+      "summary": "ABD'de insan hakları üzerine faaliyet gösteren 33 organizasyon, İsrail'in alıkoyduğu, Gazze'deki Kemal Advan Hastanesi Müdürü Dr. Hüsam Ebu Safiyye'nin \"derhal ve koşulsuz\" serbest bırakılması çağrısı yaptı.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 20:00 UTC"
+    },
+    {
+      "title": "Google, 1 milyar dolarlık uzlaşma kapsamında, çocuklara yapay zekasız arama seçeneği sunacak",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak/4161954",
+      "summary": "Google, \"13 yaşından küçük çocuklar için Gemini sohbet robotunu ve yapay zeka destekli arama özelliklerini ebeveynlerin onayını almadan varsayılan olarak etkinleştirdiği\" yönündeki iddiaları çözüme kavuşturmak üzere 1 milyar dolar ödemeyi kabul etti.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 19:53 UTC"
+    },
+    {
+      "title": "Lübnan'da Hizbullah destekçileri Beyrut'ta bazı yolları trafiğe kapatarak gösterilerini 16. günde de sürdürdü",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrutta-bazi-yollari-trafige-kapatarak-gosterilerini-16-gunde-de-surdurdu/4161953",
+      "summary": "Lübnan'da hükümetin Dahr el-Baydar bölgesinde ele geçirilen Hizbullah'a ait patlayıcılara ilişkin dosyayı Adalet Konseyine sevk etme kararını protesto eden Hizbullah destekçileri, gösterilerin 16. gününde bazı yolları trafiğe kapattı.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 19:52 UTC"
+    },
+    {
+      "title": "Cumhurbaşkanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığının 2027 yılı bütçeleri TBMM Genel Kurulunda kabul edildi",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-ile-calisma-ve-sosyal-guvenlik-bakanliginin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi/4161950",
+      "summary": "TBMM Genel Kurulunda, Cumhurbaşkanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığının 2027 yılı bütçeleri kabul edildi.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 19:49 UTC"
+    },
+    {
+      "title": "Rusya'da yaklaşık 300 Amerikan şirketi faaliyetlerini sürdürüyor",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/ekonomi/rusyada-yaklasik-300-amerikan-sirketi-faaliyetlerini-surduruyor/4161940",
+      "summary": "Rusya Başbakan Yardımcısı ve Maliye Bakanı Anton Siluanov, ülkede yaklaşık 300 Amerikan şirketinin faaliyet gösterdiğini, Amerikan şirketlerinin yalnızca yüzde 17'sinin Rusya'dan ayrıldığını söyledi.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 19:46 UTC"
+    },
+    {
+      "title": "TBMM Başkanı Kurtulmuş: Terörsüz Türkiye meselesini başarıyla gerçekleştireceğiz",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/gundem/tbmm-baskani-kurtulmus-terorsuz-turkiye-meselesini-basariyla-gerceklestirecegiz-966841.html",
+      "summary": "Türkiye Büyük Millet Meclisi Başkanı Numan Kurtulmuş, \"Şehitlerimizin ve gazilerimizin hatıralarına en ufak bir halel getirmeden yolumuza devam edeceğiz. İnşallah 'Terörsüz Türkiye' meselesini başarıyla gerçekleştireceğiz, sonuç alacağız ve bu memlekette bir daha asla terör yer bulamayacaktır.\" dedi.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 19:31 UTC"
+    },
+    {
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg",
+      "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "source": "BBC World",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 19:26 UTC"
+    },
+    {
+      "title": "Rusya'da yaklaşık 300 Amerikan şirketi faaliyetlerini sürdürüyor",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/dunya/rusyada-yaklasik-300-amerikan-sirketi-faaliyetlerini-surduruyor-966840.html",
+      "summary": "Rusya Başbakan Yardımcısı ve Maliye Bakanı Anton Siluanov, ülkede yaklaşık 300 Amerikan şirketinin faaliyet gösterdiğini, Amerikan şirketlerinin yalnızca yüzde 17'sinin Rusya'dan ayrıldığını söyledi.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 19:21 UTC"
+    },
+    {
+      "title": "Fransa, tamamen yapay zekayla üretilen eserlere yönelik kamu desteğinin önüne geçmek istiyor",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/dunya/fransa-tamamen-yapay-zekayla-uretilen-eserlere-yonelik-kamu-desteginin-onune-gecmek-istiyor-966839.html",
+      "summary": "Fransa'da tamamen yapay zekayla üretilen eserlerin, kamu desteği almasının önüne geçmek isteyen Kültür Bakanlığı, bu desteği talep edenlerin 2027'den itibaren yapay zeka kullanıp kullanmadıklarını bildirmesini istedi.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 19:15 UTC"
+    },
+    {
+      "title": "EGO otobüsü ile kamyon çarpıştı: 14 yaralı",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/turkiye/ego-otobusu-ile-kamyon-carpisti-14-yarali-966838.html",
+      "summary": "Başkentte EGO otobüsü ile hafriyat kamyonunun çarpışması sonucu 14 kişi yaralandı.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-16 19:05 UTC"
+    },
+    {
+      "title": "Samsung'dan ABD'de 133 milyar dolarlık çip yatırımı",
+      "image": "https://geoim.bloomberght.com/l/2026/12/16/ver1797447558/3797953/jpg/320x180",
+      "link": "https://www.bloomberght.com/samsung-dan-abd-de-133-milyar-dolarlik-cip-yatirimi-3797953",
+      "summary": "Samsung Electronics, Teksas'taki yarı iletken yatırımlarını toplam 133 milyar dolara çıkaracağını duyurdu. Şirket, bu tutarın yaklaşık 75 milyar dolarlık bölümünü Taylor'da üç yeni üretim tesisi kurmak için kullanacak.",
+      "source": "Bloomberg HT",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-12-16 18:58 UTC"
+    },
+    {
+      "title": "Bakan Işıkhan'dan asgari ücret ve emekli aylıkları açıklaması",
+      "image": "https://geoim.bloomberght.com/l/2026/12/16/ver1797446085/3797952/jpg/320x180",
+      "link": "https://www.bloomberght.com/bakan-isikhan-dan-asgari-ucret-ve-emekli-ayliklari-aciklamasi-3797952",
+      "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, asgari ücret görüşmelerinin sürdüğünü belirterek çalışanların alım gücü ile işverenlerin üretim ve istihdam kapasitesini birlikte değerlendirdiklerini söyledi. Işıkhan, taraflar için mümkün olan en iyi noktada buluşmayı amaçladıklarını vurguladı.",
+      "source": "Bloomberg HT",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-12-16 18:33 UTC"
     },
     {
       "title": "Cumhurbaşkanı Yardımcısı Yılmaz: 1,8 trilyon dolarlık bir ekonomimiz var",
@@ -20,42 +605,6 @@
       "published_at": "2026-12-16 18:23 UTC"
     },
     {
-      "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
-      "image": "",
-      "link": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
-      "summary": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain's 2-0 win over Mamelodi Sundowns of South Africa.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 18:23 UTC"
-    },
-    {
-      "title": "İçişleri Bakan Yardımcısı Yiğitbaşı: KADES, şu ana kadar 10 milyon 457 bin 512 kez indirildi",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakan-yardimcisi-yigitbasi-kades-su-ana-kadar-10-milyon-457-bin-512-kez-indirildi/4161861",
-      "summary": "İçişleri Bakan Yardımcısı Yiğitbaşı, \"KADES, şu ana kadar 10 milyon 457 bin 512 kez indirildi. Uygulama üzerinden 2 milyon 363 bin 323 ihbar alındı. Bu ihbarların yüzde 63'ünü asıl, yüzde 37'sini ise asılsız ihbarlar oluşturdu.\" dedi.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 18:22 UTC"
-    },
-    {
-      "title": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
-      "summary": "UN Secretary-General Antonio Guterres expressed “profound sorrow” over the killing of two Nepalese peacekeepers.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 18:22 UTC"
-    },
-    {
-      "title": "AK Parti Genel Başkanvekili Ala'dan, Cumhurbaşkanı Erdoğan'ın G20 temaslarına ilişkin paylaşım",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskanvekili-aladan-cumhurbaskani-erdoganin-g20-temaslarina-iliskin-paylasim/4161860",
-      "summary": "AK Parti Genel Başkanvekili Efkan Ala, G20 Liderler Zirvesi'ne ilişkin \"Sayın Cumhurbaşkanımızın liderliğinde Türkiye, sistemin kurallarının nasıl işlemesi gerektiği konusunda söz üreten bir aktör olarak konumlanmaktadır.\" ifadelerini kullandı.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 18:20 UTC"
-    },
-    {
       "title": "İsrail, Suriye'de vurduğu BM tesisine ambulans ve sivil savunma ekiplerinin ulaşmasını engelledi",
       "image": "",
       "link": "https://www.trthaber.com/haber/dunya/israil-suriyede-vurdugu-bm-tesisine-ambulans-ve-sivil-savunma-ekiplerinin-ulasmasini-engelledi-966836.html",
@@ -65,31 +614,13 @@
       "published_at": "2026-12-16 18:20 UTC"
     },
     {
-      "title": "Malatya'da hafif ticari araç duvara çarptı: 2 ölü, 4 yaralı",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/turkiye/malatyada-hafif-ticari-arac-duvara-carpti-2-olu-4-yarali-966835.html",
-      "summary": "Malatya'da hafif ticari aracın istinat duvarına çarparak devrilmesi sonucu 2 kişi öldü, 4 kişi yaralandı.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 18:11 UTC"
-    },
-    {
-      "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9d2/live/ddd16cc0-c9b1-11f1-a04a-83cd2533e4f9.jpg",
+      "link": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
       "source": "BBC World",
       "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 18:08 UTC"
-    },
-    {
-      "title": "İsrail'in BM personeli ve tesislerine yönelik saldırıları Suriye'den Yemen'e uzanıyor",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/dunya/israilin-bm-personeli-ve-tesislerine-yonelik-saldirilari-suriyeden-yemene-uzaniyor/4161851",
-      "summary": "İsrail ordusunun Suriye'nin güneyindeki BM üssüne düzenlediği saldırıda 3 BM askerinin hayatını kaybetmesi, İsrail'in geçmişte BM personeli ve tesislerini hedef aldığı olayları yeniden gündeme getirdi.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 18:04 UTC"
+      "published_at": "2026-12-16 18:10 UTC"
     },
     {
       "title": "İran, ABD ablukasına karşı yeni ticaret yolları arıyor",
@@ -99,105 +630,6 @@
       "source": "Bloomberg HT",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-12-16 18:01 UTC"
-    },
-    {
-      "title": "Bakan Göktaş: Şehitlerimizin aziz hatırasını daima yaşatacağız",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/gundem/bakan-goktas-sehitlerimizin-aziz-hatirasini-daima-yasatacagiz-966834.html",
-      "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Terörsüz Türkiye sürecine ilişkin, \"Bu geleceği inşa ederken şehitlerimizin aziz hatırasını daima yaşatacağız. Gazilerimizin haklarını, ailelerimizin hassasiyetlerini gözeterek milletimizin huzur ve güvenliğini her şeyin üzerinde tutacağız.\" dedi.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:59 UTC"
-    },
-    {
-      "title": "Cumhurbaşkanı Yardımcısı Yılmaz: Bütçe yükünün azalmasıyla bir mali alanın oluştuğunu görüyoruz",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/ekonomi/cumhurbaskani-yardimcisi-yilmaz-butce-yukunun-azalmasiyla-bir-mali-alanin-olustugunu-goruyoruz/4161848",
-      "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, bütçe yükünün azalmasıyla bir mali alanın oluştuğunu ve bunu iki öncelikli alanda değerlendireceklerini belirtti.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:58 UTC"
-    },
-    {
-      "title": "ABD, Tom Barrack’ın Suriye ve Irak Özel Temsilcisi olarak görev süresini uzattı",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/dunya/abd-tom-barrack-in-suriye-ve-irak-ozel-temsilcisi-olarak-gorev-suresini-uzatti/4161846",
-      "summary": "ABD yönetimi, ABD'nin Ankara Büyükelçisi Tom Barrack’ın Suriye ve Irak Özel Temsilcisi olarak görev süresini 6 ay daha uzattığını duyurdu.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:57 UTC"
-    },
-    {
-      "title": "Prens Harry'nin ailesiyle birlikte sarayda bir gece kalma talebi reddedildi",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/dunya/prens-harrynin-ailesiyle-birlikte-sarayda-bir-gece-kalma-talebi-reddedildi/4161844",
-      "summary": "Londra'yı ziyaret eden İngiltere Kralı 3. Charles'ın küçük oğlu Prens Harry, eşi Meghan Markle ve çocuklarının Kraliyet ailesine ait saraylardan birinde bir gece kalma talebinin reddedildiği belirtildi.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:56 UTC"
-    },
-    {
-      "title": "ABD, Tom Barrackın Suriye ve Irak Özel Temsilcisi olarak görev süresini uzattı",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/dunya/abd-tom-barrackin-suriye-ve-irak-ozel-temsilcisi-olarak-gorev-suresini-uzatti-966832.html",
-      "summary": "ABD yönetimi, ABD'nin Ankara Büyükelçisi Tom Barrackın Suriye ve Irak Özel Temsilcisi olarak görev süresini 6 ay daha uzattığını duyurdu.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:56 UTC"
-    },
-    {
-      "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
-      "summary": "Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:52 UTC"
-    },
-    {
-      "title": "Burdurdaki kavgada 7 kişiye öfke kontrolü yükümlülüğü",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/turkiye/burdurdaki-kavgada-7-kisiye-ofke-kontrolu-yukumlulugu-966833.html",
-      "summary": "Burdur'da kafede çıkan kavgada 1 kişi yaralandı, gözaltına alınan 9 şüpheliden 2'si tutuklandı. 7 şüpheliye ise öfke yönetimi programlarına katılma şartıyla adli kontrol kararı verildi.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:51 UTC"
-    },
-    {
-      "title": "Trump'ın, Epstein yasa tasarısını imzalaması ya da veto etmesi için süresi bugün doluyor",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/dunya/trumpin-epstein-yasa-tasarisini-imzalamasi-ya-da-veto-etmesi-icin-suresi-bugun-doluyor/4161835",
-      "summary": "Epstein dosyasına ilişkin daha fazla belgenin açıklanmasını ve bunun için yasal mekanizmalar kurulmasını öngören \"Epstein Dosyaları Şeffaflık Yasası 2\" tasarısı, ABD Başkanı Trump'ın veto etmemesi halinde bu gece yarısı yasalaşacak.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:48 UTC"
-    },
-    {
-      "title": "Trump'ın, Epstein yasa tasarısını imzalaması ya da veto etmesi için süresi bugün doluyor",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/dunya/trumpin-epstein-yasa-tasarisini-imzalamasi-ya-da-veto-etmesi-icin-suresi-bugun-doluyor-966830.html",
-      "summary": "Reşit olmayan kız çocuklarına yönelik fuhuş ağı kurduğu iddiasıyla yargılandığı sırada hapishanede ölü bulunan Jeffrey Epstein dosyasına ilişkin daha fazla belgenin açıklanmasını ve bunun için yasal mekanizmalar kurulmasını öngören \"Epstein Dosyaları Şeffaflık Yasası 2\", ABD Başkanı Donald Trump'ın veto etmemesi halinde bu gece yarısı yasalaşacak.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:48 UTC"
-    },
-    {
-      "title": "Samsung, Texas'taki yarı iletken yatırımlarını 133 milyar dolara çıkaracak",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/samsung-texastaki-yari-iletken-yatirimlarini-133-milyar-dolara-cikaracak/4161833",
-      "summary": "Samsung Electronics, ABD'nin Texas eyaletindeki yarı iletken üretim yatırımlarını toplam 133 milyar dolara çıkarmayı ve 3 yeni üretim tesisi kurmayı planladığını duyurdu.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:46 UTC"
-    },
-    {
-      "title": "Şırnak'ta minibüs şarampole devrildi: 1 ölü, 9 yaralı",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/turkiye/sirnakta-minibus-sarampole-devrildi-1-olu-9-yarali-966831.html",
-      "summary": "Şırnak'ın İdil ilçesinde işçileri taşıyan minibüsün şarampole devrilmesi sonucu 1 kişi öldü, 9 kişi yaralandı.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:46 UTC"
     },
     {
       "title": "Florida couple charged after pet raccoon kills baby at nursery",
@@ -218,69 +650,6 @@
       "published_at": "2026-12-16 17:45 UTC"
     },
     {
-      "title": "Bakan Göktaş: Bu geleceği inşa ederken şehitlerimizin aziz hatırasını daima yaşatacağız",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/gundem/bakan-goktas-bu-gelecegi-insa-ederken-sehitlerimizin-aziz-hatirasini-daima-yasatacagiz/4161831",
-      "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Terörsüz Türkiye sürecine ilişkin, \"Bu geleceği inşa ederken şehitlerimizin aziz hatırasını daima yaşatacağız.\" dedi.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:43 UTC"
-    },
-    {
-      "title": "FIFA'dan futbola 250 milyon dolarlık dayanışma desteği",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/spor/fifadan-futbola-250-milyon-dolarlik-dayanisma-destegi/4161827",
-      "summary": "FIFA, 2025 FIFA Kulüpler Dünya Kupası'ndan elde edilen gelirin kulüp futbolunun gelişimine katkı sağlaması amacıyla 250 milyon dolarlık dayanışma fonu oluşturulmasını onayladı.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:41 UTC"
-    },
-    {
-      "title": "İran Cumhurbaşkanı Pezeşkiyan, ABD'nin kısıtlamalarını aşmak için yeni ticaret yolları aradıklarını söyledi",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/dunya/iran-cumhurbaskani-pezeskiyan-abdnin-kisitlamalarini-asmak-icin-yeni-ticaret-yollari-aradiklarini-soyledi/4161824",
-      "summary": "İran Cumhurbaşkanı Mesud Pezeşkiyan, ABD'nin deniz ablukası ve ticari kısıtlamalarını aşmak amacıyla alternatif ticaret yolları oluşturmak için çalıştıklarını bildirdi.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:35 UTC"
-    },
-    {
-      "title": "Bakan Çiftçi: Şehitlerimizin emaneti attığımız her adımda vicdanımızın pusulası olacak",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/gundem/bakan-ciftci-sehitlerimizin-emaneti-attigimiz-her-adimda-vicdanimizin-pusulasi-olacak-966829.html",
-      "summary": "İçişleri Bakanı Mustafa Çiftçi, \"Şehitlerimizin hatırasını incitecek, gazilerimizin fedakarlığını unutturacak hiçbir anlayışa müsaade etmeyeceğiz. Onların emaneti, attığımız her adımda vicdanımızın pusulası olacaktır.\" dedi.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:31 UTC"
-    },
-    {
-      "title": "İran: Hürmüz Boğazının doğusunda ve batısında 4 petrol tankerinde patlama meydana geldi",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-ve-batisinda-4-petrol-tankerinde-patlama-meydana-geldi-966828.html",
-      "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazının doğusunda ve batısında 4 petrol tankerinde patlama meydana geldiğini duyurdu.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:31 UTC"
-    },
-    {
-      "title": "Bakan Işıkhan: Asgari ücrette amacımız, çalışanlar ve işverenler için mümkün olan en iyi noktada buluşmak",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/ekonomi/bakan-isikhan-asgari-ucrette-amacimiz-calisanlar-ve-isverenler-icin-mumkun-olan-en-iyi-noktada-bulusmak/4161819",
-      "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 2027 yılı için belirlenecek asgari ücrete ilişkin, \"Amacımız, tarafların görüşlerini dikkatle dinleyerek çalışanlarımız ve işverenlerimiz için mümkün olan en iyi noktada buluşmaktır.\" dedi.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:30 UTC"
-    },
-    {
-      "title": "İngiltere'de toplu katliam ve Kraliyet ailesine saldırı planı yapan şahıs 20 yıl hapse çarptırıldı",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/dunya/ingilterede-toplu-katliam-ve-kraliyet-ailesine-saldiri-plani-yapan-sahis-20-yil-hapse-carptirildi-966827.html",
-      "summary": "İngiltere'de toplu katliam ve Kraliyet ailesine saldırı planı yaptığı gerekçesiyle suçlu bulunan şahıs 20 yıl hapis cezasına çarptırıldı.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:26 UTC"
-    },
-    {
       "title": "Borsa İstanbul’dan 62 endekste isim değişikliği - Borsa Gundem",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUEIxWHM0MVhZX1lKMk1CeWU2SFZtRTN4VmZIeGpiZHFyT21ZZzZ5U05OenNBSEhZTmZMdGcweUJ2aFoxMHZyTHlxZGhaTm5qUGNvaDdMUlh1eHg3akRlejJpdjU5ZkprY0U4V1RoOTZnci1EWWNYaUxmWUI0dENDS1pkQQ?oc=5",
@@ -299,24 +668,6 @@
       "published_at": "2026-12-16 17:21 UTC"
     },
     {
-      "title": "Bakan Çiftçi: Şehitlerimizin hatırasını incitecek, hiçbir anlayışa müsaade etmeyeceğiz",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/gundem/bakan-ciftci-sehitlerimizin-hatirasini-incitecek-hicbir-anlayisa-musaade-etmeyecegiz/4161809",
-      "summary": "İçişleri Bakanı Mustafa Çiftçi, \"Şehitlerimizin hatırasını incitecek, gazilerimizin fedakarlığını unutturacak hiçbir anlayışa müsaade etmeyeceğiz. Onların emaneti, attığımız her adımda vicdanımızın pusulası olacaktır.\" dedi.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:19 UTC"
-    },
-    {
-      "title": "İletişim Başkanı Duran: Güney Kafkasya'da barışın tesisi yönünde atılan adımı memnuniyetle karşılıyoruz",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-guney-kafkasyada-barisin-tesisi-yonunde-atilan-adimi-memnuniyetle-karsiliyoruz-966825.html",
-      "summary": "İletişim Başkanı Burhanettin Duran, \"Uluslararası Barış ve Refah İçin Trump Yolu\" girişimine ilişkin, \"Güney Kafkasya'da kalıcı barışın tesisi yönünde atılan bu adımı, Azerbaycan ve Ermenistan'ın ortaya koyduğu çözüm iradesini ve yapıcı yaklaşımı memnuniyetle karşılıyoruz.\" değerlendirmesinde bulundu.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:14 UTC"
-    },
-    {
       "title": "Anthropic, Nvidia çipleri için 17 milyar dolarlık finansman arıyor",
       "image": "https://geoim.bloomberght.com/l/2026/12/16/ver1797441070/3797949/jpg/320x180",
       "link": "https://www.bloomberght.com/anthropic-nvidia-cipleri-icin-17-milyar-dolarlik-finansman-ariyor-3797949",
@@ -326,58 +677,13 @@
       "published_at": "2026-12-16 17:10 UTC"
     },
     {
-      "title": "Gazze'deki hükümet, İsrail'in bölgeye kış yardımları ulaştırıldığı iddialarını yalanladı",
+      "title": "Piyasalarda düşüş! Gram altın 6 bin liranın altına geriledi, Borsa İstanbul değer kaybetti - A Haber",
       "image": "",
-      "link": "https://www.trthaber.com/haber/dunya/gazzedeki-hukumet-israilin-bolgeye-kis-yardimlari-ulastirildigi-iddialarini-yalanladi-966826.html",
-      "summary": "Gazze'deki hükümet, katil İsrail'in bölgeye kış yardımlarının ulaştırıldığı ve selin etkilerinin giderildiği yönündeki açıklamalarını yalanlayarak, Gazze Şeridi'nde insani koşullarda gerçek bir iyileşme veya kolaylaşma yaşanmadığını, aksine durumun hızla kötüleştiğini bildirdi.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:10 UTC"
-    },
-    {
-      "title": "Bakan Güler: Atılan adımlar şehitlerimizin aziz hatırasına asla leke düşürmeyecek",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/gundem/bakan-guler-atilan-adimlar-sehitlerimizin-aziz-hatirasina-asla-leke-dusurmeyecek-966824.html",
-      "summary": "Milli Savunma Bakanı Yaşar Güler, \"Terörsüz Türkiye\" sürecine ilişkin, \"Atılan tüm adımlar şehitlerimizin aziz hatırasına asla leke düşürmeyecek, gazilerimizin onuruna, asaletine ve emeklerine zarar vermeyecek niteliktedir.\" ifadesini kullandı.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:09 UTC"
-    },
-    {
-      "title": "Bakan Güler: Atılan tüm adımlar şehitlerimizin aziz hatırasına asla leke düşürmeyecek niteliktedir",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/gundem/bakan-guler-atilan-tum-adimlar-sehitlerimizin-aziz-hatirasina-asla-leke-dusurmeyecek-niteliktedir/4161790",
-      "summary": "Milli Savunma Bakanı Yaşar Güler, \"Terörsüz Türkiye\" sürecine ilişkin, \"Atılan tüm adımlar şehitlerimizin aziz hatırasına asla leke düşürmeyecek, gazilerimizin onuruna, asaletine ve emeklerine zarar vermeyecek niteliktedir.\" ifadesini kullandı.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:07 UTC"
-    },
-    {
-      "title": "Sultangazi'de çatlakların meydana geldiği bina mühürlendi",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/turkiye/sultangazide-catlaklarin-meydana-geldigi-bina-muhurlendi-966823.html",
-      "summary": "İstanbul Sultangazi'de çatlakların oluştuğu 6 katlı bina tahliye edilerek mühürlendi.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 17:00 UTC"
-    },
-    {
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "source": "BBC World",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 16:54 UTC"
-    },
-    {
-      "title": "Live: Israeli shelling of UN position in Syria kills four peacekeepers",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-      "summary": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 16:20 UTC"
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeGZuekY0OHB6OVd4WW03akJkTlFKbEQ3NzR0c2tvRHpELTBGSEdNOTlranlnWDV4UUpZRTYyMWhrRlI1b1BVaUU1S0ZhZkhZV1VuVi02SHVtMmVzdkxRdDJKR3FjVUxITXE3VFA4bGhEVzA1cXdEVTUtaHoxcWJkNktxUjA1WHY2MmFZSno0ZDM4LVZTWENHV194OFBHSENCWlprdTY0ZlRqZDBIVFdaaHNrX0x2b0dVRGR1SEZEaXcxR3pabndvc1NfNlFLMi1icmZ3?oc=5",
+      "summary": "Piyasalarda düşüş! Gram altın 6 bin liranın altına geriledi, Borsa İstanbul değer kaybetti A Haber",
+      "source": "Google News - Piyasalar",
+      "category": "Piyasalar",
+      "published_at": "2026-12-16 16:25 UTC"
     },
     {
       "title": "Piyasalarda kırmızı gün: Altın ve Bitcoin düştü - Manisa Haberleri",
@@ -389,38 +695,11 @@
       "published_at": "2026-12-16 16:19 UTC"
     },
     {
-      "title": "Gram altın 6 bin liranın altına düştü! 16 Aralık 2026 - Samsun Gazetesi",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZXFHVjQ0OHhlRFR6aDVKa1VqamZCLXYzcjZ5aklJV3Q4bm4yNExRT1JTcmcyc3hLdld2RmtxQWlZSkhac2xtRklibmViVXc3YjZpMXpIcElvWE8zTl85czJRdkFoYVdscUJmXzJQWldIaHhnYXdxMnF1RHZGLUxOSHhMcFRyRmlkZ1E?oc=5",
-      "summary": "Gram altın 6 bin liranın altına düştü! 16 Aralık 2026 Samsun Gazetesi",
-      "source": "Google News - Piyasalar",
-      "category": "Piyasalar",
-      "published_at": "2026-12-16 16:16 UTC"
-    },
-    {
-      "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
-      "summary": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 16:15 UTC"
-    },
-    {
       "title": "Hrant Dink cinayetinde yeni raporlar: Aile ve avukatlar Ogün Samast'ın rolünü sorguluyor",
       "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae07/live/579054f0-f92c-11f1-93c6-db28be1b7370.png",
       "link": "https://www.bbc.com/turkce/articles/c6lykepxyxkvo?at_medium=RSS&at_campaign=rss",
       "summary": "Gazeteci ve yazar Hrant Dink'in 19 Ocak 2007'de öldürülmesine ilişkin yeni bulgular içeren iki uzman raporu İstanbul Cumhuriyet Başsavcılığı'na sunuldu. Dink ailesi, avukatları ve bağımsız araştırma şirketlerinin yöneticileri raporlara ilişkin basın toplantısı düzenledi. Video kayıtlara göre fiziksel olarak Samast'ın cinayeti işlemesinin mümkün olmadığı, Samast kaçtıktan sonra bir silah sesinin daha duyulmuş olabileceği açıklandı.",
       "source": "BBC Türkçe",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 16:14 UTC"
-    },
-    {
-      "title": "International coalition appeals to church leaders to act on Palestine",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
-      "summary": "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
-      "source": "Al Jazeera",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-16 16:14 UTC"
     },
@@ -434,24 +713,6 @@
       "published_at": "2026-12-16 16:09 UTC"
     },
     {
-      "title": "Meta'dan ABD'de çocuklara yönelik önlemler: Instagram ve Facebook'ta ne değişiyor?",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7163/live/d0531dd0-f91a-11f1-a177-cdd300155b36.jpg",
-      "link": "https://www.bbc.com/turkce/articles/c6lym33x1pvzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Meta davaların ardından ABD'deki sosyal medya platformlarına gençler için kısıtlamalar getirdi. Gençlere ekran molaları vermeleri söylenecek ve ebeveynler de çocuklarının izlediği içerikleri kısmen kontrol edebilecekler.",
-      "source": "BBC Türkçe",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 16:08 UTC"
-    },
-    {
-      "title": "Israeli forces raid school, detain students in occupied West Bank",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
-      "summary": "Several students and teachers were detained by Israeli forces following a raid on al-Mughayyir secondary school.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 16:07 UTC"
-    },
-    {
       "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdbd/live/945e3830-f962-11f1-8195-9b194497d3ab.jpg",
       "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
@@ -461,24 +722,6 @@
       "published_at": "2026-12-16 16:02 UTC"
     },
     {
-      "title": "US states seek moratorium on AI development without safeguards",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
-      "summary": "In lawsuit naming top AI companies, four states ask judge to halt AI development until regulations are put in place.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 15:55 UTC"
-    },
-    {
-      "title": "Beyond politics: Viral moments from this year’s G20 summit",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
-      "summary": "G20 summits are never short of viral moments as world leaders meet, greet, and interact. This year was no exception.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 15:47 UTC"
-    },
-    {
       "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55f/live/23d44e60-f967-11f1-a177-cdd300155b36.png",
       "link": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
@@ -486,15 +729,6 @@
       "source": "BBC World",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-16 15:46 UTC"
-    },
-    {
-      "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
-      "summary": "The ⁠Israeli ⁠military says its forces fired an artillery ⁠shell that “inadvertently” struck a UN facility in Syria.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 15:42 UTC"
     },
     {
       "title": "Apple ve Micron'dan 8,5 milyar dolarlık çip anlaşması",
@@ -513,24 +747,6 @@
       "source": "Google News - Piyasalar",
       "category": "Piyasalar",
       "published_at": "2026-12-16 15:34 UTC"
-    },
-    {
-      "title": "Gaza families struggle to survive winter as rain floods displacement tents",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
-      "summary": "Gaza families struggle to survive winter as rain floods displacement tents",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 15:29 UTC"
-    },
-    {
-      "title": "Khelif empowering a new generation of female boxers",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/khelif-empowering-a-new-generation-of-female-boxers?traffic_source=rss",
-      "summary": "Khelif empowering a new generation of female boxers",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 15:25 UTC"
     },
     {
       "title": "Durukan Şekerleme'den iki bankaya kredi ödemesinde gecikme",
@@ -560,24 +776,6 @@
       "published_at": "2026-12-16 14:59 UTC"
     },
     {
-      "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
-      "summary": "A British court sentenced Robinson, whose real name is Stephen Yaxley-Lennon, for harassing two journalists.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 14:58 UTC"
-    },
-    {
-      "title": "Papuan protesters clash with Indonesian police after deadly riots",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
-      "summary": "Papuan protesters clashed with Indonesian police during a week-long demonstration to demand independence.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 14:55 UTC"
-    },
-    {
       "title": "ABD'de iş faaliyetleri dokuz ayın en yavaş hızında büyüdü",
       "image": "https://geoim.bloomberght.com/l/2026/12/16/ver1797432909/3797936/jpg/320x180",
       "link": "https://www.bloomberght.com/abdde-is-faaliyetleri-dokuz-ayin-en-yavas-hizinda-buyudu-3797936",
@@ -585,15 +783,6 @@
       "source": "Bloomberg HT",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-12-16 14:54 UTC"
-    },
-    {
-      "title": "At least two peacekeepers killed as Israeli fire hits UN post in Syria",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
-      "summary": "Israeli military says an artillery shell “inadvertently” struck the UN facility in southern Syria.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 14:53 UTC"
     },
     {
       "title": "Türkiye-Mısır savunma işbirliği anlaşması neden önemli?",
@@ -641,51 +830,6 @@
       "published_at": "2026-12-16 14:21 UTC"
     },
     {
-      "title": "Almanya ek doğalgaz tedariki için yeni ihale açtı",
-      "image": "https://geoim.bloomberght.com/l/2026/12/16/ver1797430208/3797921/jpg/320x180",
-      "link": "https://www.bloomberght.com/almanya-ek-dogalgaz-tedariki-icin-yeni-ihale-acti-3797921",
-      "summary": "Almanya, ülkedeki doğalgaz depolarının doluluk oranının yüzde 45'in altına gerilemesinin ardından kış aylarında arz güvenliğini sağlamak amacıyla Ocak 2027'nin ikinci yarısı için 21 bin 300 megavat kapasiteli ilave gaz tedarik ihalesi başlattı.",
-      "source": "Bloomberg HT",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-16 14:09 UTC"
-    },
-    {
-      "title": "Memnu hakları iade edilen Abdullah Zeydan: 'Kayyumun gerekçesi ortadan kalktı'",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/53c3/live/da4530e0-f955-11f1-b36e-f5b06db2f034.jpg",
-      "link": "https://www.bbc.com/turkce/articles/c81dvwl5lp6no?at_medium=RSS&at_campaign=rss",
-      "summary": "Yerine kayyum atanan Van Büyükşehir Belediye Başkanı Abdullah Zeydan'ın, mahkeme kararıyla yasaklanan hakları, yani memnu hakları iade edildi. BBC Türkçe'ye konuşan Zeydan, mahkeme kararı ile kayyum uygulamasının gerekçesini ortadan kaldırdığını söyledi.",
-      "source": "BBC Türkçe",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 13:58 UTC"
-    },
-    {
-      "title": "Altın fiyatları geriledi! İşte günün kapanış rakamı - Haber 500",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ1UzZ3JMUUM0dVRhencxMGNGTUVFdW1FbHc4aEFSZDVnYlRuTVJCUlhCZUpVODZ0eFU1eXo3cGI2ZW1uOEFFLTZXUURWNlI0WDZUVTFSMTdCbTVxZFFZdHZ5a2U0eGtJdlBPRGpvdmdPWGpkcVFTVU5RQ2dWSDZtcQ?oc=5",
-      "summary": "Altın fiyatları geriledi! İşte günün kapanış rakamı Haber 500",
-      "source": "Google News - Piyasalar",
-      "category": "Piyasalar",
-      "published_at": "2026-12-16 13:56 UTC"
-    },
-    {
-      "title": "Erdoğan: (Made in EU) Bu yanlış yoldan dönülmesine yönelik beklentimizi koruyoruz",
-      "image": "https://geoim.bloomberght.com/l/2026/12/16/ver1797431874/3797906/jpg/320x180",
-      "link": "https://www.bloomberght.com/erdogan-made-in-eu-bu-yanlis-yoldan-donulmesine-yonelik-beklentimizi-koruyoruz-3797906",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan G20 Zirvesi'nden dönüş yolunda medya mensuplarına yaptığı açıklamalarda Made in EU konusundaki gelişmelerle ilgili olarak, \"Girilen bu yanlış yoldan dönülmesine yönelik beklentimizi halen koruyoruz. Ama buna rağmen hatada ısrar edilirse, biz tıpkı savunma sanayiinde olduğu gibi kendi alternatiflerimizi üretir, yola çok daha güçlü bir şekilde devam ederiz\" ifadelerini kullandı.",
-      "source": "Bloomberg HT",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-16 13:54 UTC"
-    },
-    {
-      "title": "ABD'de perakende satışlar yatay seyretti",
-      "image": "https://geoim.bloomberght.com/l/2026/12/16/ver1797428312/3797905/jpg/320x180",
-      "link": "https://www.bloomberght.com/abd-de-perakende-satislar-yatay-seyretti-3797905",
-      "summary": "ABD'de Kasım ayında perakende satışlar bir önceki aya göre yatay seyrederek beklentilere paralel geldi.",
-      "source": "Bloomberg HT",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-16 13:36 UTC"
-    },
-    {
       "title": "Banksy'nin yeni eseri Galler'de bir dükkan duvarında ortaya çıktı",
       "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/642e/live/d8b71b00-f94e-11f1-91f0-89536d3253f4.jpg",
       "link": "https://www.bbc.com/turkce/articles/cxm2m3qn8gdzo?at_medium=RSS&at_campaign=rss",
@@ -693,15 +837,6 @@
       "source": "BBC Türkçe",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-16 13:30 UTC"
-    },
-    {
-      "title": "Küresel hisse senetleri, 2026 kazançlarını silmenin eşiğinde",
-      "image": "https://geoim.bloomberght.com/l/2026/12/16/ver1797427938/3797902/jpg/320x180",
-      "link": "https://www.bloomberght.com/kuresel-hisse-senetleri-2026-kazanclarini-silmenin-esiginde-3797902",
-      "summary": "Yapay zekâ odaklı işlemler ve ekonomik büyümeye dair endişeler finansal piyasaları sarsarken, küresel hisse senedi piyasaları yıl başından bu yana elde ettikleri tüm kazanımları silmenin eşiğine geldi.",
-      "source": "Bloomberg HT",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-16 13:29 UTC"
     },
     {
       "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
@@ -720,15 +855,6 @@
       "source": "Google News - Ekonomi",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-12-16 13:14 UTC"
-    },
-    {
-      "title": "Anthropic'ten yeni bir yapay zeka uyarısı",
-      "image": "https://geoim.bloomberght.com/l/2026/12/16/ver1797426821/3797901/jpg/320x180",
-      "link": "https://www.bloomberght.com/anthropic-ten-yeni-bir-yapay-zeka-uyarisi-3797901",
-      "summary": "ABD'li yapay zeka şirketi Anthropic'in kurucu ortaklarından Jack Clark, yapay zeka şirketlerine yönelik bağlayıcı yasal düzenlemelerin hayata geçirilmemesi durumunda kaos ve kontrol kaybı ihtimalinin artacağı uyarısında bulundu.",
-      "source": "Bloomberg HT",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-16 13:13 UTC"
     },
     {
       "title": "18 bin tonu aşkın buğday nasıl kayboldu, depolar nasıl denetleniyor?",
@@ -758,40 +884,13 @@
       "published_at": "2026-12-16 13:02 UTC"
     },
     {
-      "title": "Dünya Altın Konseyi'nden 2027 altın beklentisi",
-      "image": "https://geoim.bloomberght.com/l/2026/12/16/ver1797426664/3797900/jpg/320x180",
-      "link": "https://www.bloomberght.com/dunya-altin-konseyi-nden-2027-altin-beklentisi-3797900",
-      "summary": "Dünya Altın Konseyi Küresel Araştırma Başkanı Juan Carlos Artigas, altın fiyatlarının mevcut seviyelerden yüzde 10 ila 15'ten daha fazla gerilemesini düşük bir ihtimal olarak değerlendirdi.",
-      "source": "Bloomberg HT",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-16 12:58 UTC"
-    },
-    {
-      "title": "'TRIPP Projesi' için Türkiye dahil altı ülkenin imzaladığı yeni bildirge ne anlama geliyor?",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/88ca/live/c65c0dd0-f944-11f1-91f0-89536d3253f4.jpg",
-      "link": "https://www.bbc.com/turkce/articles/cxzd96e9qm04o?at_medium=RSS&at_campaign=rss",
-      "summary": "ABD, Türkiye, Azerbaycan, Ermenistan, Kazakistan ve Özbekistan \"Trump Yolu\" olarak adlandırılan transit koridorunu destekleyen bir bildiri imzaladı. Bu bildirge ne anlama geliyor? Ülkeleri nasıl etkileyecek?",
-      "source": "BBC Türkçe",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 12:49 UTC"
-    },
-    {
-      "title": "Putin'den ExxonMobil'e ek süre",
-      "image": "https://geoim.bloomberght.com/l/2026/12/16/ver1797424820/3797898/jpg/320x180",
-      "link": "https://www.bloomberght.com/putin-den-exxonmobil-e-sure-uzatimi-3797898",
-      "summary": "Rusya Devlet Başkanı Vladimir Putin, ABD'li enerji şirketi ExxonMobil'in Sakhalin-1 petrol ve doğalgaz projesindeki payının satışı için tanınan süreyi bir yıl uzattı.",
-      "source": "Bloomberg HT",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-16 12:39 UTC"
-    },
-    {
-      "title": "Merkez Bankası Başkanı Karahan banka yöneticileriyle bir araya geldi! Masada 2027 beklentileri vardı - İstanbul Ticaret Gazetesi",
+      "title": "2026 paranın korunma yılı oldu: Peki hangi yatırım aracı kazandırdı? Yeni yılda ilk 6 aya dikkat! - A Haber",
       "image": "",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY3hBdTNGbWdqcWJXQkxlTzM0U1Q4MERraEV4VENYdE5lRlJIYUlWbGRCa3BjeWNXTmNZRUJpcmkzd0NyTGRFLVBaZ1dkQVdEYkk0YnNKZ0cwRUpXOHoyRjVzeVYzckZPM193U21lWUEzTm4wSkNGYk1sLXIyRHdIUno1SGM0Y2NUSDJqVEsybHI2OENEUkxhazRoNGtWWVFYbkpNOHVPWlNMVXpqLXlVTnppMkJhTzI4bVZhQXhOdVl2UHo5MFZpV290ckh1U05X?oc=5",
-      "summary": "Merkez Bankası Başkanı Karahan banka yöneticileriyle bir araya geldi! Masada 2027 beklentileri vardı İstanbul Ticaret Gazetesi",
-      "source": "Google News - Ekonomi",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-16 12:17 UTC"
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONm9QaDhlcFRrbmZwZ05UcUkxSTdHSFRZWUN1OFJ6R0Y5LW5DSlVtLXk3c2tmM1VVUEZMOGlrREdLbGRGbG9aRU05LVNrc1E4Sm9hNFprRXhTMV8xRmVXZTBRRVV4eTF6bW15SmpfaHFBQnM3cVJRTnFoWlBzRUxjN0pCYU42aGhFbjdqaGJGQVl5bHA2X2lLbzVXSG5EMVlaLXQ2amtWb01aUFhoS3FHZw?oc=5",
+      "summary": "2026 paranın korunma yılı oldu: Peki hangi yatırım aracı kazandırdı? Yeni yılda ilk 6 aya dikkat! A Haber",
+      "source": "Google News - Piyasalar",
+      "category": "Piyasalar",
+      "published_at": "2026-12-16 12:45 UTC"
     },
     {
       "title": "Avengers Doomsday eleştirmenlerden geçer not alamadı: 'Marvel tarihinin en kötü filmi'",
@@ -801,105 +900,6 @@
       "source": "BBC Türkçe",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-16 11:38 UTC"
-    },
-    {
-      "title": "Günün ilk yarısında Borsa İstanbul’da satışlar öne çıktı - EKOTÜRK",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSXNKQVBGQzc3ZmtBV3R1VEhUUjJfbkRnLTVqeVA0dUxSQk40TFBZWHJUS3pOVzhNNGgxUjF0T0prOTc4amowREl3cExjZmZEVktqUEtycGNWbmNtZl8ybmphVlcyVTA5T2FnMFBmcFdQLVFNZEp5Q0IxamtjNWI2amViek13dm53Z3p0dXJVUWZBV3Ntc0E?oc=5",
-      "summary": "Günün ilk yarısında Borsa İstanbul’da satışlar öne çıktı EKOTÜRK",
-      "source": "Google News - Piyasalar",
-      "category": "Piyasalar",
-      "published_at": "2026-12-16 11:16 UTC"
-    },
-    {
-      "title": "Piyasalarda gün ortası / 16 Aralık 2026 - Canlı Gaste",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uZXRST2poRnNhVjhSREtQZnVFN2lUMnptVGE2WkZiMmNJV2hEU3dQVXN4cy1yZkNCV1QxTmhIUTl3SnVTb3p1bzZJcU1zcTZ1cGlkWl9LREgxZHc5QWF0YmdIZW5mZmdSS2k5WlltN2NoOGV3NHRQZFNQUXE?oc=5",
-      "summary": "Piyasalarda gün ortası / 16 Aralık 2026 Canlı Gaste",
-      "source": "Google News - Piyasalar",
-      "category": "Piyasalar",
-      "published_at": "2026-12-16 10:18 UTC"
-    },
-    {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-      "source": "BBC World",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 10:02 UTC"
-    },
-    {
-      "title": "Yeni Parti'nin 'yedek parti' stratejisi ne?",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/505f/live/933bbfc0-f937-11f1-a6e4-e9bb739c70df.jpg",
-      "link": "https://www.bbc.com/turkce/articles/c6d71qwxww8qo?at_medium=RSS&at_campaign=rss",
-      "summary": "15 Mayıs 2027'den önce yapılabilecek olası bir baskın seçime veya karşılaşabileceği hukuki engellere karşı \"yedek parti\" stratejisi izleyen Yeni Parti, bu yöndeki ilk somut adımı attı.",
-      "source": "BBC Türkçe",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-16 09:56 UTC"
-    },
-    {
-      "title": "Merkez Bankası'ndan yeni karar! Ek hesaplarda uygulama 2028'e uzatıldı - Ekonomi Haberleri | Video - CNN Türk",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaFRlNi1WalJOUlJfT3QxT0RuQ0FPblZFamJqQ1dMSW9JZ0NKenN6dk4xUXpBTjhtVGVILTlFOGxxTEwtLVZWQlhXc3VOQmdCVnpUWXBHOWtzQXpaTkJ3eWhMSk1hcEJabHQzTE9lTU9FZGFiemQzMlowU2dqaG85blZzY2k1Q0JwYndab0VZZzlmVldvQU5ySWE0RGJMTk50a1NDUXdsNWQyNFlzV1M0RTFvcw?oc=5",
-      "summary": "Merkez Bankası'ndan yeni karar! Ek hesaplarda uygulama 2028'e uzatıldı - Ekonomi Haberleri | Video CNN Türk",
-      "source": "Google News - Ekonomi",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-16 09:46 UTC"
-    },
-    {
-      "title": "İsveç Merkez Bankası faizi sabit tuttu, 2027 için artırım sinyalini korudu - Paratic Haber",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS1A1aEpCSWtRS2F2cmRqMDZDRkdFc2NQUW95X1owTDBkV3A2eEVsbnBycklGdWtzUXBHWklTbVBnMjNrcHJQTFZ5ZFAtLWk5YlIxS0ZsWlVVSVFRZnBHV09vRHJkd3FkeWNHM1IwMkxqYzlCLXFJLVdlRGFSdEpJRkRJb3hPQXF3T3RrblNITmswSFVqNEtubUZ3?oc=5",
-      "summary": "İsveç Merkez Bankası faizi sabit tuttu, 2027 için artırım sinyalini korudu Paratic Haber",
-      "source": "Google News - Ekonomi",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-16 09:05 UTC"
-    },
-    {
-      "title": "İsveç Merkez Bankası faiz oranını değiştirmedi, hızlı artış sinyali vermedi - Bloomberght",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcTJmTDhXUE5wdzVkU3ctZUVYRnI4Z1Z6SFN2Qk1ONFgzUDBKNnkwbUdIZGo2V0Q5cFNGXzBmNEZPNmo5QUlFR2M4VmVRLW83V1VpaFpiZ2tIN0JtNWgyT2N6SzBIWXNHaFFJeDljTVhRQTlETGtjSWxyZFN4elQ4Y19MVjlDLU9fMGxMUDVzRVdXRUJtZm9yUm41QXZUUXhaYVdsQndBOGZ5dzZjQVBn?oc=5",
-      "summary": "İsveç Merkez Bankası faiz oranını değiştirmedi, hızlı artış sinyali vermedi Bloomberght",
-      "source": "Google News - Ekonomi",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-16 09:03 UTC"
-    },
-    {
-      "title": "3 yıllık kayıp dönemi bitiyor mu? Yunus Şahin Borsa İstanbul’u sırtlayacak sektörü açıkladı - Ekonomim",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUo2QjNOX0RJa0VhclVmS0VzT05GWFRVajVCV3ZrTFhxQ1NaUzdGbU00NFpNZmFGNmlsYy1uMUlaWFY1WnlRc0xmQU13cU1mN2J4cXF2OTVCR1pvenpmS1NZRWg5VGpXQmFnamRGcjhQcThTNllET0wxVGpITUJEb00zOFd3TU9vSk54VnNUcGhhUnhzRjZnUFZsejVobi1Sdmh1TVQ3RXQ0b3dXX1BkTm14U0EyUjIxNlgwMGtXQzYyMGREaURtWXNha3N2VkVMcGJaWTFGNUJsQzdtNTVTNmwxang?oc=5",
-      "summary": "3 yıllık kayıp dönemi bitiyor mu? Yunus Şahin Borsa İstanbul’u sırtlayacak sektörü açıkladı Ekonomim",
-      "source": "Google News - Piyasalar",
-      "category": "Piyasalar",
-      "published_at": "2026-12-16 09:02 UTC"
-    },
-    {
-      "title": "Gürcistan merkez bankası politika faizini %8,5’e yükseltti - Investing.com Türkiye",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONHJmeU10UXZxVzNDeV9tdDRab1BfdjZTdWhhb1hQVVRmdFNNM1U3SjBhUVN5SlhSRzJQMl9tQWViT1NYVzVkYzJaaWJaY0RYSW1pYWw2bVdKUlBEYTIyTkNDbGRPQXNFNnF6QUtYVHBadU9KYmxyYkdCeWVlUzZaTzBOdnZNT0YzSTJMSkFDZHZRR2lNc2xza2JUQ01VZlZSQXZWcjM1bDZOVUR6YnpIcFc2NHJvY2Rf?oc=5",
-      "summary": "Gürcistan merkez bankası politika faizini %8,5’e yükseltti Investing.com Türkiye",
-      "source": "Google News - Ekonomi",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-16 08:47 UTC"
-    },
-    {
-      "title": "Merkez Bankası verileri: Konut fiyatlarındaki artış oranı belli oldu, kiralarda zirve değişmedi - Yurtsever",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPazZTZ1owcXpmVV81N2hnMUxIUzgwSDRUZTFRUXh5SndlUVV2Yl9kamlWdXhXaG1BQUg5TEl3ZXhKUVZNUjJyTjBSZnkyWDRDbzJIUl9OMmEzUW9mV1J2Ynl3UlZJMmM3WjlMbktEdEwydk9FS2VDeVFEcjRJT2c3WENVXzdfczhoMVNRc2hKbXpEZDBJOXgzeV9iX2VkcVdYSGc3OHV0dmF6VUhGcXgwcnJoWjVoWXpLVEdMR2pwbUJDLXE0eFRxc1NIb9IB0AFBVV95cUxNRUtZd0lxNThnanJRbWxpMHV4b29uT2NlQ0FkLXNSZDhYSFNBeU9OUDBLOXpVTkFtb0wydE85VVpucmt1V2QtYV8wdmZESEd3SnVaMF9MNkpiM3pmMXprMGdKaVI3V3Ytd2NEdzdTQTVCSW92T0tWd0J3ZHAtSDliazM0NUY5a1QydXBNUTlsWnlMcExET0JJZlZ0TWJoMmZhRFk1U0JaRVdlWVVtVmszZ09Nc1hKdTQyQkpVTFRoRjZvRUNIUFJKTVNkcmRkNEZT?oc=5",
-      "summary": "Merkez Bankası verileri: Konut fiyatlarındaki artış oranı belli oldu, kiralarda zirve değişmedi Yurtsever",
-      "source": "Google News - Ekonomi",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-16 08:29 UTC"
-    },
-    {
-      "title": "İngiltere'de yıllık enflasyon kasımda sabit kaldı: Gözler Merkez Bankası'nın faiz kararında - Gazete Oksijen",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVVdvMUR0V2d2aXlhaDBIZklwcGtVVDhLc0l2TlQyTDh1MjdqSVRhc1ZseURGaGFCOF93X0pHejVORHJhMlp0Z0l1WFVody1HWk1QdlVMUDRXQmdIT3Y1aFM1ODg0elluaVkxUXkwU2ZMVnMtVXdSTmlWRFVzOVd3ZUg0NDktZmZBYkFKVmVlbGgzVG10aHhNcC1HVVJVZElROWU1V0VIWS1SRjdMdjZtbU5fQVVERVJnM2VsRWpiZkFlUkNTdjdyRw?oc=5",
-      "summary": "İngiltere'de yıllık enflasyon kasımda sabit kaldı: Gözler Merkez Bankası'nın faiz kararında Gazete Oksijen",
-      "source": "Google News - Ekonomi",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-16 08:08 UTC"
     }
   ]
 }
