@@ -1,14 +1,275 @@
 {
-  "updated_at": "2026-12-18 23:00 UTC",
+  "updated_at": "2026-12-19 01:58 UTC",
   "items": [
+    {
+      "title": "Belgian inmates stage prison break worthy of cinema",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+      "summary": "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 01:34 UTC"
+    },
+    {
+      "title": "İngiliz Başbakan Burnham, Buckingham Sarayı'nın çekincelerine rağmen Lordlar Kamarası'nı kaldırmakta kararlı",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/ingiliz-basbakan-burnham-buckingham-sarayinin-cekincelerine-ragmen-lordlar-kamarasini-kaldirmakta-kararli/4164333",
+      "summary": "İngiltere Başbakanı Andy Burnham, parlamentonun üst kanadı Lordlar Kamarası'nın kaldırılması planını savunarak, siyasete duyulan güvenin yeniden kazanılmasının geleneksel tören ve gösterişten daha önemli olduğunu bildirdi.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 01:12 UTC"
+    },
+    {
+      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+      "summary": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 01:08 UTC"
+    },
+    {
+      "title": "Huzur İstanbul uygulamasında 1160 kişi yakalandı",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/turkiye/huzur-istanbul-uygulamasinda-1160-kisi-yakalandi-967131.html",
+      "summary": "İstanbul'da düzenlenen \"Huzur İstanbul\" uygulamasında çeşitli suçlardan aranan 733 şüphelinin de aralarında bulunduğu 1160 kişi gözaltına alındı.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 01:01 UTC"
+    },
+    {
+      "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+      "summary": "Trump threatens to pull US troops in meeting with South Korean leader",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 00:52 UTC"
+    },
+    {
+      "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+      "summary": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 00:43 UTC"
+    },
+    {
+      "title": "Yemen'deki Husiler: Suudi Arabistan, Hudeyde Limanı'nı hava saldırılarıyla hedef aldı",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/yemendeki-husiler-suudi-arabistan-hudeyde-limanini-hava-saldirilariyla-hedef-aldi/4164331",
+      "summary": "Yemen'deki İran destekli Husiler, Suudi Arabistan'ın kontrollerindeki başkent Sana'nın yanı sıra Kızıldeniz'e açılan Hudeyde Limanı'nı hava saldırılarıyla hedef aldığını iddia etti.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 00:42 UTC"
+    },
+    {
+      "title": "Trump'a göre, iki yıl dolmadan Küba ile ilgili \"çok çarpıcı ve olumlu bir gelişme\" yaşanacak",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/trumpa-gore-iki-yil-dolmadan-kuba-ile-ilgili-cok-carpici-ve-olumlu-bir-gelisme-yasanacak/4164329",
+      "summary": "ABD Başkanı Donald Trump, Küba'nın yıllardır ABD'ye karşı \"düşmanca\" bir tutum içinde olduğunu iddia ederek, iki yıl dolmadan Küba ile ilgili çok \"çarpıcı ve olumlu\" bir gelişme yaşanacağını düşündüğünü belirtti.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 00:36 UTC"
+    },
+    {
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "source": "BBC World",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 00:33 UTC"
+    },
+    {
+      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+      "summary": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 00:22 UTC"
+    },
+    {
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69fb/live/b1d01980-fb40-11f1-857b-116d6e26972c.jpg",
+      "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+      "source": "BBC World",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 00:16 UTC"
+    },
+    {
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "source": "BBC World",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 00:12 UTC"
+    },
+    {
+      "title": "'İnsan hayvanat bahçeleri': Eğlence ve eğitim kisvesi altında ırkçılık nasıl meşrulaştı?",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/06d5/live/8e0c2cb0-fb3f-11f1-a096-a738c34967b6.jpg",
+      "link": "https://www.bbc.com/turkce/articles/c9rkgke23xxmo?at_medium=RSS&at_campaign=rss",
+      "summary": "Bir yüzyılı aşkın süre boyunca yerli halklar, Afrikalılar, Asyalılar ve sömürgeleştirilmiş diğer toplulukların üyeleri, Avrupa ve Kuzey Amerika'da ücret ödeyerek gelen kalabalıklara canlı sergi nesneleri olarak gösterildi.",
+      "source": "BBC Türkçe",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 00:03 UTC"
+    },
+    {
+      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+      "summary": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 00:00 UTC"
+    },
+    {
+      "title": "Canada’s commitment to international law stops at Palestine",
+      "image": "",
+      "link": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+      "summary": "A new tribunal report lays bare the extent of Canadian complicity in Israel's crimes, past and present.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-18 23:55 UTC"
+    },
     {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
       "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
+      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
       "source": "BBC World",
       "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 22:41 UTC"
+      "published_at": "2026-12-18 23:54 UTC"
+    },
+    {
+      "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+      "image": "",
+      "link": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+      "summary": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-18 23:54 UTC"
+    },
+    {
+      "title": "Rapor: İsrailli casus yazılım şirketi Candiru, Android güvenlik açığıyla WeChat kullanıcılarını hedef aldı",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/rapor-israilli-casus-yazilim-sirketi-candiru-android-guvenlik-acigiyla-wechat-kullanicilarini-hedef-aldi/4164325",
+      "summary": "İsrailli casus yazılım şirketi Candiru'nun, WeChat'in Android uygulamasında, kullanıcının bağlantı adresine veya dosyaya tıklamasına gerek kalmadan çalışan bir güvenlik açığıyla WeChat kullanıcılarını hedef aldığı ortaya çıktı.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-18 23:33 UTC"
+    },
+    {
+      "title": "İstanbul Başakşehir, Süper Lig'de bugün Erzurumspor FK ile karşılaşacak",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/spor/istanbul-basaksehir-super-ligde-bugun-erzurumspor-fk-ile-karsilasacak/4164323",
+      "summary": "İstanbul Başakşehir, Trendyol Süper Lig'in 16. haftasında bugün sahasında Erzurumspor FK ile mücadele edecek.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-18 23:31 UTC"
+    },
+    {
+      "title": "Irak Başbakanı Zeydi, Ketaib Hizbullah’ın çekildiği Curf es-Sahar’da incelemelerde bulundu",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydi-ketaib-hizbullah-in-cekildigi-curf-es-sahar-da-incelemelerde-bulundu/4164322",
+      "summary": "Irak Başbakanı Ali ez-Zeydi, Babil vilayetine bağlı Curf es-Sahar’da saha incelemeleri yaptı.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-18 23:30 UTC"
+    },
+    {
+      "title": "Nijerya'da ülke içinde yerinden edilenlerin sayısı 3,7 milyona ulaştı",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/nijeryada-ulke-icinde-yerinden-edilenlerin-sayisi-3-7-milyona-ulasti/4164320",
+      "summary": "Nijerya'da güvenlik sorunları, iklim değişikliği ve topluluklar arası çatışmalar nedeniyle ülke içinde yerinden edilen kişilerin sayısının 3,7 milyona ulaştığı bildirildi.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-18 23:27 UTC"
+    },
+    {
+      "title": "KADEM'in 10. İnovasyonda Kadın Girişimcilik Kampı'nda ödüller sahiplerini buldu",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/gundem/kademin-10-inovasyonda-kadin-girisimcilik-kampinda-oduller-sahiplerini-buldu/4164318",
+      "summary": "Kadın ve Demokrasi Vakfı (KADEM) tarafından bu yıl ilk kez uluslararası ölçekte düzenlenen 10. İnovasyonda Kadın Girişimcilik Kampı'nın ödül töreni gerçekleştirildi.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-18 23:26 UTC"
+    },
+    {
+      "title": "Borsa İstanbul’da dönemsel endeks değişiklikleri açıklandı - Borsa Gundem",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNDh5c2VZN2dHVGlSYndmRENjcHhuRTBIM3BwTjV6aG9YRW9aUVN0QllQaFRxTWNpbzFiNndTWFAzMkJBVzhfM3hBYjc0dGh6cXV6Q1ViM19jLTYwd2tGY0tHUUlXQ19YNkNiRkU5WGVyNUtYUmdnWkpmOVhXMzM2cHZZSV91UFBjRE5iNkl5bnlzdw?oc=5",
+      "summary": "Borsa İstanbul’da dönemsel endeks değişiklikleri açıklandı Borsa Gundem",
+      "source": "Google News - Piyasalar",
+      "category": "Piyasalar",
+      "published_at": "2026-12-18 23:26 UTC"
+    },
+    {
+      "title": "Drones hit three ships off Romania, leaving one captain missing",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+      "summary": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-18 23:24 UTC"
+    },
+    {
+      "title": "ABD'de sigorta şirketi CEO'su cinayetinin zanlısı Luigi Mangione'ye 35 yıl hapis cezası",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4fc3/live/dc891360-fb37-11f1-92f7-d98120b0a54f.jpg",
+      "link": "https://www.bbc.com/turkce/articles/cknv4vzry8pmo?at_medium=RSS&at_campaign=rss",
+      "summary": "Luigi Mangione, UnitedHealthcare yöneticisi Brian Thompson'ı takip ederek öldürmekten 35 yıldan fazla hapis cezasına çarptırıldı. 28 yaşındaki Mangione, ABD'de artan sağlık hizmetleri maliyetlerine ilişkin tartışmaların odak noktası haline gelen 2024'teki cinayetle bağlantılı suçlamaları Ağustos ayında kabul etmişti.",
+      "source": "BBC Türkçe",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-18 23:20 UTC"
+    },
+    {
+      "title": "Anthropic'in piyasa değeri 2 trilyon doları aştı",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/ekonomi/anthropicin-piyasa-degeri-2-trilyon-dolari-asti-/4164316",
+      "summary": "Claude yapay zeka modellerinin geliştiricisi Anthropic'in piyasa değeri, hisselerindeki yükselişle ilk kez 2 trilyon doların üzerine çıktı.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-18 23:04 UTC"
+    },
+    {
+      "title": "Trump, hiçbir ülkeye ticaret açığı vermek istemediklerini söyledi",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/trump-hicbir-ulkeye-ticaret-acigi-vermek-istemediklerini-soyledi/4164315",
+      "summary": "ABD Başkanı Donald Trump, Güney Kore Devlet Başkanı Lee Jae Myung ile bu ülkeye verdikleri ticaret açığını görüşeceklerini belirterek, hiçbir ülkeye açık vermek istemediklerini bildirdi.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-18 23:02 UTC"
+    },
+    {
+      "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+      "summary": "Mourners gathered at a Brooklyn funeral home to remember \"Jacky\" Liang Jie Cai, Chinese chef killed in a subway assault.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-18 22:59 UTC"
+    },
+    {
+      "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+      "image": "",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+      "summary": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-18 22:43 UTC"
+    },
+    {
+      "title": "Merkez Bankası PPK Toplantı takvimi 2027 açıklandı | Ocak ayı Merkez Bankası PPK Toplantısı ne zaman, hangi tarihte? Merkez Bankası faiz kararı ne zaman açıklanacak? - Bigpara",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQVnctZlJEMVhuclRWVGx6eXZJZmQ3Ym1CeW9ReTc3YmtqZWd4QTdkd1JEajNVUVdVSVU3cm5ybFBsWm5wSTR0c3BZSEJ3VTVXQnZ4ZHBGTE96ZXlkcWt2Smp6cm1qQVdOQk1kM05ERkdOSm9aT2xOOGNIUl9Gb2F3eDhoMGlvcnRNWTFlcERLNklpOEV3d18zYmlaUVJlU1hsOFFmM2VzNFAyaWltbGZ5Y0tlNGQxTlVaU2VJRzhBQTV0N1BMRFE1V3F2b252TmY4SlhZNUNNWHJwd0s3THVZNngyWTJTRmpOVjJ6ajcwZ0NFdU9udFhZcHIxWHF6aktrODNBSkMyTzczN3FFb3Z3U3RkSWVPaDBo?oc=5",
+      "summary": "Merkez Bankası PPK Toplantı takvimi 2027 açıklandı | Ocak ayı Merkez Bankası PPK Toplantısı ne zaman, hangi tarihte? Merkez Bankası faiz kararı ne zaman açıklanacak? Bigpara",
+      "source": "Google News - Ekonomi",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-12-18 22:36 UTC"
     },
     {
       "title": "How UNESCO’s intangible heritage list became a political flashpoint",
@@ -101,24 +362,6 @@
       "published_at": "2026-12-18 21:35 UTC"
     },
     {
-      "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
-      "summary": "The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 21:34 UTC"
-    },
-    {
-      "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
-      "summary": "Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 21:29 UTC"
-    },
-    {
       "title": "Bakan Bolat: 'Made in EU' düzenlemesi Avrupa'daki istihdamı olumsuz etkileyebilir",
       "image": "",
       "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-made-in-eu-duzenlemesi-avrupadaki-istihdami-olumsuz-etkileyebilir-967127.html",
@@ -153,33 +396,6 @@
       "source": "Bloomberg HT",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-12-18 21:14 UTC"
-    },
-    {
-      "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-      "image": "",
-      "link": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
-      "summary": "Megaspeed Indonesia flagged for aiding 'users of concern', triggering restrictions on access to advanced US technology.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 20:53 UTC"
-    },
-    {
-      "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
-      "image": "",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
-      "summary": "On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 20:47 UTC"
-    },
-    {
-      "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
-      "summary": "Chad on 'the front line of the world's largest displacement crisis', UN Refugee Agency official warns.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 20:47 UTC"
     },
     {
       "title": "Bakan Bolat: (AB'nin sanayi düzenlemeleri) Avrupalı firmalara büyük zarar vereceğini kendilerine anlattık",
@@ -218,15 +434,6 @@
       "published_at": "2026-12-18 20:25 UTC"
     },
     {
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-      "source": "BBC World",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 20:23 UTC"
-    },
-    {
       "title": "Bakan Fidan: Türkiye olarak yapıcı ve öncü rolümüzü kararlılıkla sürdüreceğiz",
       "image": "",
       "link": "https://www.trthaber.com/haber/gundem/bakan-fidan-turkiye-olarak-yapici-ve-oncu-rolumuzu-kararlilikla-surdurecegiz-967125.html",
@@ -234,15 +441,6 @@
       "source": "TRT Haber",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-18 20:17 UTC"
-    },
-    {
-      "title": "Dışişleri Bakanı Fidan, Türkiye'nin sınamalar karşısında yapıcı ve öncü rolünü sürdüreceğini bildirdi",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-turkiyenin-sinamalar-karsisinda-yapici-ve-oncu-rolunu-surdurecegini-bildirdi/4164252",
-      "summary": "Dışişleri Bakanı Hakan Fidan, Ankara'nın ortak sınamalar karşısında somut işbirliğinin geliştirilmesi için yapıcı ve öncü rolünü kararlılıkla sürdüreceğini bildirdi.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 20:15 UTC"
     },
     {
       "title": "AB'de şeker üretimi 40 yılın en düşük seviyesine düşebilir",
@@ -254,33 +452,6 @@
       "published_at": "2026-12-18 20:11 UTC"
     },
     {
-      "title": "How tricky will it be to scrap the House of Lords?",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
-      "summary": "UK PM Andy Burnham's surprise announcement raises rare royal reaction to political question.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 20:08 UTC"
-    },
-    {
-      "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-      "summary": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 20:06 UTC"
-    },
-    {
-      "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-      "summary": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 20:06 UTC"
-    },
-    {
       "title": "Bakan Güler'den S400 açıklaması: Başka ihtiyaçlarla değiştirmek istiyoruz",
       "image": "",
       "link": "https://www.trthaber.com/haber/gundem/bakan-gulerden-s-400-aciklamasi-baska-ihtiyaclarla-degistirmek-istiyoruz-967124.html",
@@ -288,24 +459,6 @@
       "source": "TRT Haber",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-18 19:59 UTC"
-    },
-    {
-      "title": "Anadolu Efes, sahasında Armani Olimpia Milan'a 77-72 mağlup oldu",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/spor/anadolu-efes-sahasinda-armani-olimpia-milana-77-72-maglup-oldu/4164233",
-      "summary": "Anadolu Efes, Basketbol Avrupa Ligi'nin (EuroLeague) 18. haftasında konuk ettiği İtalya ekibi Armani Olimpia Milan'a 77-72 mağlup oldu.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 19:58 UTC"
-    },
-    {
-      "title": "Kerkük’te eski ITC Başkanı Hasan Turan’ın oğlu arabasında ölü bulundu",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/dunya/kerkuk-te-eski-itc-baskani-hasan-turan-in-oglu-arabasinda-olu-bulundu/4164232",
-      "summary": "Irak’ın Kerkük kentinde, eski Irak Türkmen Cephesi (ITC) Başkanı Hasan Turan’ın oğlu Enes Turan, arabasında ölü bulundu.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 19:57 UTC"
     },
     {
       "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
@@ -335,15 +488,6 @@
       "published_at": "2026-12-18 19:55 UTC"
     },
     {
-      "title": "Serbia raises death toll from arms factory explosions to 16 people",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
-      "summary": "Searches continue as European experts assess whether evacuated residents can safely return home.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 19:47 UTC"
-    },
-    {
       "title": "Microsoft kuantuma dayanıklı şifreleme takvimini öne çekti",
       "image": "https://geoim.bloomberght.com/l/2026/12/18/ver1797622921/3798302/jpg/320x180",
       "link": "https://www.bloomberght.com/microsoft-kuantuma-dayanikli-sifreleme-takvimini-one-cekti-3798302",
@@ -351,33 +495,6 @@
       "source": "Bloomberg HT",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-12-18 19:41 UTC"
-    },
-    {
-      "title": "Lübnan'da Hizbullah destekçilerinin gösterilerinin 18. gününde de olaylar çıktı",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-gosterilerinin-18-gununde-de-olaylar-cikti/4164226",
-      "summary": "Lübnan'da hükümetin Hizbullah'a ait patlayıcılara ilişkin dosyayı Adalet Konseyine sevk etme kararına karşı başlatılan gösterilerin 18. gününde de başkent Beyrut'taki Hükümet Sarayı çevresinde olaylar çıktı.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 19:32 UTC"
-    },
-    {
-      "title": "Microsoft, kuantum sonrası kriptografiye geçiş sürecini hızlandırıyor",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/microsoft-kuantum-sonrasi-kriptografiye-gecis-surecini-hizlandiriyor/4164225",
-      "summary": "ABD'li teknoloji şirketi Microsoft, yapay zeka destekli saldırıların mevcut şifreleme algoritmalarındaki zayıflıkları ortaya çıkarma riskini artırması üzerine, \"Kuantum Sonrası Kriptografi\" standartlarına geçiş hedefini 2029'dan 2027 sonuna çekti.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 19:31 UTC"
-    },
-    {
-      "title": "Almanya Dışişleri Bakanı Wadephul'dan Gazze'deki insani durumun iyileştirilmesi için somut adım çağrısı",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/dunya/almanya-disisleri-bakani-wadephuldan-gazzedeki-insani-durumun-iyilestirilmesi-icin-somut-adim-cagrisi/4164222",
-      "summary": "Almanya Dışişleri Bakanı Johann Wadephul, Gazze'de insani durumun iyileştirilmesi için somut adımlar atılmasını talep etti.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 19:29 UTC"
     },
     {
       "title": "Bakan Kacır: Türkiye'nin sanayide güçlenmesi, Avrupa'ya da güç katmaktadır",
@@ -407,15 +524,6 @@
       "published_at": "2026-12-18 19:09 UTC"
     },
     {
-      "title": "Amed Sportif Faaliyetler, sahasında Göztepe'yi mağlup etti",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/spor/amed-sportif-faaliyetler-sahasinda-goztepeyi-maglup-etti/4164215",
-      "summary": "Trendyol Süper Lig'in 16. haftasında Amed Sportif Faaliyetler, sahasında Göztepe'yi 3-0 mağlup etti.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 19:04 UTC"
-    },
-    {
       "title": "R4E4 Toplantısı'nın ardından ortak bildiri yayımlandı",
       "image": "",
       "link": "https://www.trthaber.com/haber/gundem/r4-e4-toplantisinin-ardindan-ortak-bildiri-yayimlandi-967121.html",
@@ -423,15 +531,6 @@
       "source": "TRT Haber",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-18 18:58 UTC"
-    },
-    {
-      "title": "Fenerbahçe, Kasımpaşa'ya 2 puan bıraktı",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/spor/fenerbahce-kasimpasaya-2-puan-birakti/4164203",
-      "summary": "Trendyol Süper Lig'in 16. haftasında Kasımpaşa'ya konuk olan Fenerbahçe, rakibiyle golsüz berabere kalarak 2 puan yitirdi.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 18:57 UTC"
     },
     {
       "title": "Merkez Bankası 2027 yol haritasını açıkladı! TL mevduat, kredi ve döviz politikası belli oldu - CNN Türk",
@@ -461,24 +560,6 @@
       "published_at": "2026-12-18 18:52 UTC"
     },
     {
-      "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
-      "summary": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 18:50 UTC"
-    },
-    {
-      "title": "Protesters rally outside Israeli Embassy in Kathmandu",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
-      "summary": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 18:46 UTC"
-    },
-    {
       "title": "AB'den İran'a gemilere yönelik saldırıları durdurma çağrısı",
       "image": "https://geoim.bloomberght.com/l/2026/12/18/ver1797619521/3798298/jpg/320x180",
       "link": "https://www.bloomberght.com/ab-den-iran-a-gemilere-yonelik-saldirilari-durdurma-cagrisi-3798298",
@@ -486,24 +567,6 @@
       "source": "Bloomberg HT",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-12-18 18:44 UTC"
-    },
-    {
-      "title": "Trabzonspor, sahasında Galatasaray MCT Technic'i mağlup etti",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/spor/trabzonspor-sahasinda-galatasaray-mct-technici-maglup-etti/4164189",
-      "summary": "Türkiye Sigorta Basketbol Süper Ligi'nin 12. haftasında Trabzonspor, sahasında Galatasaray MCT Technic'i 80-78 yenerek ligde 5 maç aradan sonra galibiyet aldı.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 18:42 UTC"
-    },
-    {
-      "title": "Başkentin simgelerinden Atakule, Katar Milli Günü'ne özel ışıklandırıldı",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/gundem/baskentin-simgelerinden-atakule-katar-milli-gunune-ozel-isiklandirildi/4164187",
-      "summary": "Başkentin simgelerinden Atakule, Katar Milli Günü dolayısıyla Katar bayrağının renklerine büründü.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 18:37 UTC"
     },
     {
       "title": "Merkez Bankası, 2027 yılı para politikası ve yol haritasını açıkladı - TRT Haber",
@@ -551,10 +614,10 @@
       "published_at": "2026-12-18 18:05 UTC"
     },
     {
-      "title": "Merkez Bankası 2027 yol haritasını açıkladı! Faiz ve döviz kuru mesajı - Dünya Gazetesi",
+      "title": "Merkez Bankası, 2027 Yılı Para Politikası'nı yayımladı - Habertürk",
       "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzFHcV8zM3hIMXgxVUFSR0hvamdNVU5GSFQxcHQxV3dxU0tNVXJKTlJwWG1lNHZVTjFOVEdxRTI3VVJ3WmItYWU3b1ZYX2pwLWtZVEI1c3VhakhmdGx4emtUdkxDWmJqdGF6MzVFcU0wRFoweGNwUUh6ZXkxRGpCanRrSFJENVV3d0xNVmlzZDNHT2xVeEtzQUhnZ0Z2WjdjZTBFNVZKX3BOUjZhVHlhNzBPaw?oc=5",
-      "summary": "Merkez Bankası 2027 yol haritasını açıkladı! Faiz ve döviz kuru mesajı Dünya Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWtnbDQtSkQ4U3k5UUFTdkc3NWF6dUs2T1ZEcjNKbUIzakE1X2F6TzhkX1FjOHRUenlwSkllVk9jS2NXdERsUVJWT3FlRXBPSWFTQ3c3RmlCZThxS213UlhfMmhTeXdTcGt5UDVWRGJGNnZaSWQ2bjJNWEhZSTZuRndwWk5McmdqSHE1RWtscmRXYUlrVVBtWkQzbw?oc=5",
+      "summary": "Merkez Bankası, 2027 Yılı Para Politikası'nı yayımladı Habertürk",
       "source": "Google News - Ekonomi",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-12-18 18:01 UTC"
@@ -668,15 +731,6 @@
       "published_at": "2026-12-18 16:30 UTC"
     },
     {
-      "title": "Bayraktar TB2'den uçuş rekoru",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/savunma/bayraktar-tb2den-ucus-rekoru-967115.html",
-      "summary": "Türkiyenin ilk milli silahlı insansız hava aracı SİHA Bayraktar TB2, 2014 yılında envantere girmesinden bu yana geçen 12 yılda toplam 1,5 milyon uçuş saatini aştı. Yüzde 100'e yakın oranda yerli sanayi katılımıyla Özdemir Bayraktar Milli Teknoloji Merkezi'nde üretilen milli SİHA, 38 ülkeye ihraç edildi.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 16:24 UTC"
-    },
-    {
       "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0c1/live/43ccbcb0-fb07-11f1-b462-6bbda1ac84cb.jpg",
       "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
@@ -722,15 +776,6 @@
       "published_at": "2026-12-18 15:48 UTC"
     },
     {
-      "title": "Borsa Günü Pozitif Kapattı: BIST 100 Yükseldi, Döviz Ve Altın Son Durum - Finans Hattı",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWTZ4T3F3U1JVSW5wN3hlWmtYOWFJUVI5NDdEbHVzMzc4Y3lQd2NBcUUwS3BDcWRQTUkzc0toVThBVG1UQVRlcHhxN1N1QWNSbjJHbEhtWURYQU1xS253R05vUnFETnBOTExrY204RjNPQ1hQc3BEdmZiX3V0TFlxa0lvU3oya2RVVUdWZE5LUEx6NTVNU0U2NG1qOA?oc=5",
-      "summary": "Borsa Günü Pozitif Kapattı: BIST 100 Yükseldi, Döviz Ve Altın Son Durum Finans Hattı",
-      "source": "Google News - Piyasalar",
-      "category": "Piyasalar",
-      "published_at": "2026-12-18 15:45 UTC"
-    },
-    {
       "title": "TUSAF'tan lisanslı depolardaki ürün eksikliğine ilişkin açıklama",
       "image": "https://geoim.bloomberght.com/l/2026/12/18/ver1797608465/3798273/jpg/320x180",
       "link": "https://www.bloomberght.com/tusaf-tan-lisansli-depolardaki-urun-eksikligine-iliskin-aciklama-3798273",
@@ -738,15 +783,6 @@
       "source": "Bloomberg HT",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-12-18 15:35 UTC"
-    },
-    {
-      "title": "Borsa İstanbul'da para girişi ve çıkışının yoğun olduğu hisseler - borsagundem.com.tr",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbG94YXg3eXFFWGc1RFNReWpVMkxjRGozUzVYSE85Rk9COWpzUFJ2dzVocXh4RXR5WUxobXVIUy1oM0R5cGFMM1dNRFJJWUFVVnFuZVVkckJVa0ZPaUtVa0RkbkNRQTBXN2V6bWtXM0YzVERUX0E0Yll5MU42QmlBeHRza0traTRGLUk1NjA0SWZRMTI0NC1YamxleGNoTUk?oc=5",
-      "summary": "Borsa İstanbul'da para girişi ve çıkışının yoğun olduğu hisseler borsagundem.com.tr",
-      "source": "Google News - Piyasalar",
-      "category": "Piyasalar",
-      "published_at": "2026-12-18 15:34 UTC"
     },
     {
       "title": "ABD'de tüketici güveni 10 ayın zirvesine çıktı",
@@ -848,15 +884,6 @@
       "published_at": "2026-12-18 12:49 UTC"
     },
     {
-      "title": "Eight people die as floods hit Tanzania's main city",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a37/live/9b0f1030-fae0-11f1-9a3b-5d1eca5dc5f4.jpg",
-      "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-      "source": "BBC World",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 12:34 UTC"
-    },
-    {
       "title": "Birleşmiş Milletler 2027'ye genel sekreter olmadan mı girecek?",
       "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/41f0/live/e0ed1920-f86b-11f1-a177-cdd300155b36.jpg",
       "link": "https://www.bbc.com/turkce/articles/cw62pp2rge67o?at_medium=RSS&at_campaign=rss",
@@ -873,33 +900,6 @@
       "source": "BBC Türkçe",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-18 11:10 UTC"
-    },
-    {
-      "title": "Rusya Merkez Bankası faizi sabit tuttu, artırıma kapıyı açık bıraktı - Foreks.com",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdnA1eUdFczNFY29pSGlERFJ5dmRDUjM5SFdhb04wZkdueGVWZjhLaWVrUWlWU09CbWtMTFdUdVNNdjQ4WU13WkNDN2NIM1lKUmJ1SU5jZUNWd2s2TDVia2pzX1VFaXBDSmtiemtMTWNNRGdIdnA5UUNPRXN5dmx4UDFuRnczRVkxYUIzQklnRm56R01ld2lPbjRlMmVsbTdySHhjemEyZ1F6b0tvSkliXzMtU2cyVkZaRmJQclhlTXJ2LTVoTkJrazJaekVSekUtY0k5N3BXakZLV1NDVTB1MFZn?oc=5",
-      "summary": "Rusya Merkez Bankası faizi sabit tuttu, artırıma kapıyı açık bıraktı Foreks.com",
-      "source": "Google News - Ekonomi",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-18 11:04 UTC"
-    },
-    {
-      "title": "Faizi sabit tutan Rusya Merkez Bankası'ndan artış sinyalleri - Bloomberght",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYnBLY0NUelh5Uk9yMk5GMlltZV9MalBzMDBPeDhUYjlaRVdLV0lqV3VkWnlxMWxUeHJ2M281Rkp3M1RtZ3dja1IzLWdFU0pzUFpGckwyRkYyVm84MXNiTWx0a3prWFgzN0FwUVZCdk9YUjZHYVRIN2lIeWtnRE5ueVVQbXVNTXktcVZnMzRUdlo5UGJudFNydWZvWUo?oc=5",
-      "summary": "Faizi sabit tutan Rusya Merkez Bankası'ndan artış sinyalleri Bloomberght",
-      "source": "Google News - Ekonomi",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-18 10:45 UTC"
-    },
-    {
-      "title": "Nezle, grip ve Covid'i nasıl ayırt edebiliriz?",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/115e/live/cf85f190-fac1-11f1-ae35-e9a3296410f4.jpg",
-      "link": "https://www.bbc.com/turkce/articles/cgq4jeepvwqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Soğuk algınlığı, grip ve Covid’in belirtileri çoğu zaman birbirine karışıyor ama ayırt edici işaretler var.",
-      "source": "BBC Türkçe",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-18 10:40 UTC"
     }
   ]
 }
