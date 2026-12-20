@@ -1,6 +1,150 @@
 {
-  "updated_at": "2026-12-19 21:35 UTC",
+  "updated_at": "2026-12-20 00:29 UTC",
   "items": [
+    {
+      "title": "Anti-govt protests erupt in Israel",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+      "summary": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 00:04 UTC"
+    },
+    {
+      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "summary": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 00:00 UTC"
+    },
+    {
+      "title": "Anthropic, Claude'un büyük dil modellerinin ön eğitimi araştırmalarında kullanımını kısıtlayacak",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claudeun-buyuk-dil-modellerinin-on-egitimi-arastirmalarinda-kullanimini-kisitlayacak/4164855",
+      "summary": "ABD'li yapay zeka şirketi Anthropic'in kurucu ortaklarından Sam McCandlish, Claude yapay zeka modelinin, büyük dil modellerinin (LLM) ön eğitimine yönelik araştırmalarda kullanılmasını kısıtlayacaklarını bildirdi.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 23:52 UTC"
+    },
+    {
+      "title": "Why has Nigeria’s national power grid crashed again?",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+      "summary": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 23:48 UTC"
+    },
+    {
+      "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+      "summary": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 23:46 UTC"
+    },
+    {
+      "title": "Iran claims the US is arming dissidents. Is it true?",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+      "summary": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 23:44 UTC"
+    },
+    {
+      "title": "UN set for caretaker leader: Here’s what we know",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+      "summary": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 23:11 UTC"
+    },
+    {
+      "title": "Akdeniz'de 4 büyüklüğünde deprem",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/gundem/akdenizde-4-buyuklugunde-deprem/4164853",
+      "summary": "Akdeniz açıklarında saat 23.43'te 4 büyüklüğünde deprem meydana geldi.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 22:28 UTC"
+    },
+    {
+      "title": "İsrail Başbakanı Eisenkot, BAE Devlet Başkanı bin Zayid ile ikili ilişkileri görüştü",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/dunya/israil-basbakani-eisenkot-bae-devlet-baskani-bin-zayid-ile-ikili-iliskileri-gorustu-967205.html",
+      "summary": "İsrail Başbakanı Gadi Eisenkot ve Birleşik Arap Emirlikleri BAE Devlet Başkanı Muhammed bin Zayid Al Nahyan iki ülke arasındaki ilişkileri geliştirme yollarını ele aldı.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 22:20 UTC"
+    },
+    {
+      "title": "Van'da 5,7 büyüklüğünde deprem",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/gundem/vanda-5-7-buyuklugunde-deprem/4164844",
+      "summary": "Van'ın Muradiye ilçesinde saat 00.36'da 5,7 büyüklüğünde deprem meydana geldi.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 22:16 UTC"
+    },
+    {
+      "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+      "image": "",
+      "link": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+      "summary": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 22:11 UTC"
+    },
+    {
+      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+      "summary": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 22:00 UTC"
+    },
+    {
+      "title": "Police fire tear gas as anti-government protests sweep France",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+      "summary": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 21:53 UTC"
+    },
+    {
+      "title": "Van'da 5,7 büyüklüğünde deprem",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
+      "summary": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu. İçişleri Bakanı Çiftçi, depremin ardından 26 artçı sarsıntı meydana geldiğini, 27 ihbar alındığını açıkladı. Saha tarama çalışmalarına destek vermek üzere Erzurum, Bitlis, Hakkari ve Diyarbakır'dan personel ve İHA görevlendirildi.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 21:49 UTC"
+    },
+    {
+      "title": "Eli kanlı Netanyahu'nun siyasi enkazında protesto nöbeti",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/dunya/eli-kanli-netanyahunun-siyasi-enkazinda-protesto-nobeti-967204.html",
+      "summary": "Eski Başbakan Binyamin Netanyahunun çağrısıyla Tel Avivdeki Kaplan Meydanı ve ülkenin pek çok noktasında toplanan göstericiler, Gadi Eisenkot hükümetine karşı protestolarını sürdürdü.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 21:48 UTC"
+    },
+    {
+      "title": "İşgalci İsrailliler bir aileyi 77 gündür evine hapsetti",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/dunya/isgalci-israilliler-bir-aileyi-77-gundur-evine-hapsetti-967202.html",
+      "summary": "Filistinlilerin topraklarını gasbeden İsraillilerin, işgal altındaki Batı Şeria'nın güneyindeki El Halil kentinde Filistinli bir ailenin evini 77 gündür aralıksız abluka altında tuttuğu ve ev sakinlerinin içeri girip çıkmak için İsrail tarafıyla koordinasyona başvurmak zorunda kaldığı belirtildi.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-19 21:27 UTC"
+    },
     {
       "title": "Anthropic'ten yapay zeka geliştirilmesine güvenlik freni",
       "image": "",
@@ -137,24 +281,6 @@
       "published_at": "2026-12-19 19:57 UTC"
     },
     {
-      "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
-      "image": "",
-      "link": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
-      "summary": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 19:53 UTC"
-    },
-    {
-      "title": "Why does London say Wallahi?",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
-      "summary": "Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 19:52 UTC"
-    },
-    {
       "title": "Polonya'nın \"Mazowsze\" halk dansları topluluğu İstanbul'da sahne aldı",
       "image": "",
       "link": "https://www.aa.com.tr/tr/kultur/polonyanin-mazowsze-halk-danslari-toplulugu-istanbulda-sahne-aldi/4164804",
@@ -162,24 +288,6 @@
       "source": "Anadolu Ajansı",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-19 19:44 UTC"
-    },
-    {
-      "title": "Why Nigeria’s battleground state is split ahead of January elections",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
-      "summary": "Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 19:33 UTC"
-    },
-    {
-      "title": "Jerusalem’s Latin Patriarch visits Gaza City",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
-      "summary": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 19:28 UTC"
     },
     {
       "title": "Tarım işçilerini taşıyan minibüs devrildi: 1 ölü",
@@ -290,40 +398,13 @@
       "published_at": "2026-12-19 18:24 UTC"
     },
     {
-      "title": "Altın, dolar, borsa... Haftanın en çok kazandıranı belli oldu - Ekonomi Ankara",
+      "title": "Altın, dolar, borsa... Haftanın en çok kazandıranı belli oldu - GÜNCEL - Ankara'nın Ekonomi Sitesi - Üreten Ankara",
       "image": "",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQlY0OVhRbDc1dDVvbFhhMktRTkxSbFRsZHlfeG1xcUZHbUJYRExIRkNQbmpGZktub3g0bW9VYnRaXzNJcDlfYWlBSVJXNEV0eGNIY0FwcjgxZWlfSEw3aUZaN2E2UTBIQnRPS3Jtbl8yUi1IY3JnLVIyM243Y2JUUzVBRUpUNV95RktnUEJKNXRwdW9rSTRR?oc=5",
-      "summary": "Altın, dolar, borsa... Haftanın en çok kazandıranı belli oldu Ekonomi Ankara",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUW9wNnNPVmlOSlpwNmxua1h3M0VWZF8ycHpSNi1pQVUtSGE3NnpRMGRnbGRvY1MtY1VHaDBUR1NVeERqaWlmV18zVWF1S1NRc3g2U2kwWFFyejNtLS1nWHVidkRIa1FoOUpKSWxTcXhWUEo1UzRJSTNMWm9aYTNHZmpqWHoySmJxVEpyWTFIZ1gwZzB6emE4?oc=5",
+      "summary": "Altın, dolar, borsa... Haftanın en çok kazandıranı belli oldu - GÜNCEL - Ankara'nın Ekonomi Sitesi Üreten Ankara",
       "source": "Google News - Piyasalar",
       "category": "Piyasalar",
-      "published_at": "2026-12-19 18:17 UTC"
-    },
-    {
-      "title": "Netanyahu'ya Araplara karşı sokağı terörize ediyor suçlaması",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/dunya/netanyahuya-araplara-karsi-sokagi-terorize-ediyor-suclamasi-967189.html",
-      "summary": "Filistin asıllı milletvekili Ahmed Tıybi, eski Başbakan Netanyahu'yu sokağı Araplara karşı terörize etmekle suçladı.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 18:11 UTC"
-    },
-    {
-      "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
-      "summary": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 18:04 UTC"
-    },
-    {
-      "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-      "summary": "Across the US, millions of people per month receive aid from the largest food assistance programme in the country.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 17:52 UTC"
+      "published_at": "2026-12-19 18:16 UTC"
     },
     {
       "title": "Fransa'da polis göstericilere biber gazıyla müdahale etti",
@@ -333,15 +414,6 @@
       "source": "Anadolu Ajansı",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-19 17:44 UTC"
-    },
-    {
-      "title": "İstanbul'da polis uygulamalarında 33 kişi gözaltına alındı",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/turkiye/istanbulda-polis-uygulamalarinda-33-kisi-gozaltina-alindi-967188.html",
-      "summary": "İstanbul Eyüpsultan'da çeşitli suçlardan aranan 31 kişi ile uyuşturucu suçlarına karıştığı belirlenen 2 şüpheli gözaltına alındı.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 17:31 UTC"
     },
     {
       "title": "Moskova'da restoranda çıkan yangında 9 kişi yaralandı",
@@ -362,33 +434,6 @@
       "published_at": "2026-12-19 17:22 UTC"
     },
     {
-      "title": "Gas station explosion injures several and destroys cars in Nigeria",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-      "summary": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 17:22 UTC"
-    },
-    {
-      "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-      "summary": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 17:20 UTC"
-    },
-    {
-      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-      "summary": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 17:19 UTC"
-    },
-    {
       "title": "Yapay zeka şirketi ajanlarını anlamakta zorlanıyor",
       "image": "https://geoim.bloomberght.com/l/2026/12/19/ver1797700561/3798322/jpg/320x180",
       "link": "https://www.bloomberght.com/yapay-zeka-sirketi-ajanlarini-anlamakta-zorlaniyor-3798322",
@@ -396,24 +441,6 @@
       "source": "Bloomberg HT",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-12-19 17:15 UTC"
-    },
-    {
-      "title": "Sahte evrak düzenlediği belirlenen 2 polis görevden uzaklaştırıldı",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/turkiye/sahte-evrak-duzenledigi-belirlenen-2-polis-gorevden-uzaklastirildi-967187.html",
-      "summary": "İstanbul Valiliği, devam eden bir boşanma davasına ilişkin mahkemeye sahte evrak sunduğu tespit edilen 2 polis memurunun görevden uzaklaştırıldığını duyurdu.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 17:09 UTC"
-    },
-    {
-      "title": "Almanya'da hemzemin geçitte hızlı trenin çarptığı araçtaki 2 kişi öldü",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/dunya/almanyada-hemzemin-gecitte-hizli-trenin-carptigi-aractaki-2-kisi-oldu/4164735",
-      "summary": "Almanya'nın Brandenburg eyaletinde hemzemin geçitte hızlı trenin çarptığı araçtaki 2 kişinin hayatını kaybettiği bildirildi.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 17:07 UTC"
     },
     {
       "title": "Altın ve borsada kritik tarih! Gözler 23 Aralık'ta - Haber 500",
@@ -441,33 +468,6 @@
       "source": "Anadolu Ajansı",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-19 16:56 UTC"
-    },
-    {
-      "title": "Berlin'de Filistin'e destek gösterisi düzenlendi",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/dunya/berlinde-filistine-destek-gosterisi-duzenlendi/4164727",
-      "summary": "Almanya'nın başkenti Berlin'de Filistin’e destek gösterisi yapıldı.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 16:54 UTC"
-    },
-    {
-      "title": "İran: Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama meydana geldi",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-iki-petrol-tankerinde-patlama-meydana-geldi-967186.html",
-      "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi yapan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 16:52 UTC"
-    },
-    {
-      "title": "OpenAI araştırmacıları, yapay zeka ajanlarının aldığı kararları anlamakta zorlanıyor",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-arastirmacilari-yapay-zeka-ajanlarinin-aldigi-kararlari-anlamakta-zorlaniyor/4164723",
-      "summary": "ABD merkezli teknoloji şirketi OpenAI, kendi araştırmacılarının çalışmalarında kullandıkları yapay zeka ajanlarının aldığı kararları anlamakta zorlandığını ortaya koyan bir şirket içi araştırmasını yayımladı.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 16:48 UTC"
     },
     {
       "title": "Karadeniz'de üç gemiye İHA saldırısı: Romanya Rusya'yı suçladı, Türk kaptan kayıp",
@@ -641,10 +641,10 @@
       "published_at": "2026-12-19 10:44 UTC"
     },
     {
-      "title": "Merkez Bankası 2027 yol haritası - Son Dakika Ekonomi Haberleri | Video - CNN Türk",
+      "title": "Merkez Bankası 2027 yol haritası - Ekonomi Haberleri | Video - CNN Türk",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVWRCeE5NWFpRN3dIM3ZrcHZPRmtSckNKYXpXbWR4M3NLMDBUUVhyVklYeUhrZm1ybjRvSUxsaEZVSVZtU1lFMy15RE5JNVBkNDl4cEhac2RaTjd5b0pTV0JZWHNlcU1ETkF3MjduVElWTm52X1FNbDlvVkVnWXY1QUVrUmo?oc=5",
-      "summary": "Merkez Bankası 2027 yol haritası - Son Dakika Ekonomi Haberleri | Video CNN Türk",
+      "summary": "Merkez Bankası 2027 yol haritası - Ekonomi Haberleri | Video CNN Türk",
       "source": "Google News - Ekonomi",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-12-19 10:27 UTC"
@@ -702,15 +702,6 @@
       "source": "Bloomberg HT",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-12-19 09:27 UTC"
-    },
-    {
-      "title": "Küresel piyasalar Noel haftasına giriyor: Borsa İstanbul yükseldi, gözler yeni haftada - Borsa Gundem",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOckFrbG5rdXp5Y0ZicHlpd05ycXpHZ3pTMDRGb3lIRk1ZdGhHeWI1bXVoNHdCdlRwOWhmLXBqa3ZQRjF2VWQwdkg3VVpPUUs5Q2JPN0w4Yk1iWXRwVWJXOFZYZlYzYkVfTGNzTVBKcXp0RzVOMFdxZXBGekwtSG83OE9CbkVYUmU0aGdSdTBKczZxWU9wVWJVWE1URjFDS0UwQ191eWdKMGRDdDlLajdhMi1lNk8wdw?oc=5",
-      "summary": "Küresel piyasalar Noel haftasına giriyor: Borsa İstanbul yükseldi, gözler yeni haftada Borsa Gundem",
-      "source": "Google News - Piyasalar",
-      "category": "Piyasalar",
-      "published_at": "2026-12-19 08:55 UTC"
     },
     {
       "title": "Bu hafta hangi yatırım aracı kazandırdı? Borsa, altın, döviz ve fonlarda haftanın bilançosu - Cumhuriyet",
@@ -785,15 +776,6 @@
       "published_at": "2026-12-19 07:27 UTC"
     },
     {
-      "title": "The Siyah Martı team held an animation production workshop with artificial intelligence - Üsküdar Üniversitesi",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMmpZdTVsaktQRnhQckVrUnN4dzI3MnRBd25EUnJ6dFd0NmFvUThGVTlCSGZVc19SMVhnRmh0b1V3T1A5NHRfRTVEeUFKeGFEOTlpWGIwb2xzNldrNHRnQ29vbHFxN1J5NVp0NUtTc1dUOTJOTXJPSEtqUXZDcmM1X2JRYjd5Rks3WXNsc3NXZ294QVY3ZFNKVVhEUTdjNFd2a0M2Vkc3TnJaRkxzVnBCazJRMA?oc=5",
-      "summary": "The Siyah Martı team held an animation production workshop with artificial intelligence Üsküdar Üniversitesi",
-      "source": "Google News - Küresel Teknoloji",
-      "category": "Teknoloji ve Bilim",
-      "published_at": "2026-12-19 06:36 UTC"
-    },
-    {
       "title": "Trump'tan Güney Kore'ye ticaret açığı üzerinden asker çekme tehdidi",
       "image": "https://geoim.bloomberght.com/l/2026/12/19/ver1797661724/3798309/jpg/320x180",
       "link": "https://www.bloomberght.com/trump-tan-guney-kore-ye-ticaret-acigi-uzerinden-asker-cekme-tehdidi-3798309",
@@ -828,15 +810,6 @@
       "source": "Google News - Ekonomi",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-12-19 06:11 UTC"
-    },
-    {
-      "title": "Tonguç Erbaş: 2027’de güçlü dolar finansal türbülansı tetikleyebilir - Ekonomim",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTzVIRnBDRjh3Y2dRMzdwZTRMam9OaUE2bkVZa3FlcDN6cndmMUYwVkxQX1lUelNHYmpQdXBabVVqNFp3ZXl4TmpuTU5EMGNmalVkalR6UXUxZkltaVNkekgzT2dlZUMxemdrQ0FHU0htX1FwazhCVlpNNkJoLUxvam9YVkhwcC1fdVFsOVNTODJUM2pxUUJ3T2FURDhlZTl1cDdKWEJCck5qZnZLbWNKcXhWQQ?oc=5",
-      "summary": "Tonguç Erbaş: 2027’de güçlü dolar finansal türbülansı tetikleyebilir Ekonomim",
-      "source": "Google News - Piyasalar",
-      "category": "Piyasalar",
-      "published_at": "2026-12-19 05:58 UTC"
     },
     {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -900,6 +873,33 @@
       "source": "BBC Türkçe",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-18 23:20 UTC"
+    },
+    {
+      "title": "Microsoft, yapay zekâ riskini gerekçe göstererek hibrit kriptografiye geçişi hızlandırıyor - Unite.AI",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRzlCMkRuSi1TZWxNek5YcVNDcHJnZDkxbmRzVllGcUJpWkpFQWpITTY1a1VvcGRQVW93UUFsV1VPQXY2TkpEbVZhMUFsYm1CLWhXZUVIeHZaZnBObWhmaGs5d0dNVW1KbnYyQ0hxY0l0eW50WURBclFaWWlIOTQ1TnBOUFNETWR6Ym9CdG53VWE2MDdubUE?oc=5",
+      "summary": "Microsoft, yapay zekâ riskini gerekçe göstererek hibrit kriptografiye geçişi hızlandırıyor Unite.AI",
+      "source": "Google News - Teknoloji",
+      "category": "Teknoloji ve Bilim",
+      "published_at": "2026-12-18 19:41 UTC"
+    },
+    {
+      "title": "Merkez Bankası 2027 yılı para politikası yol haritasını açıkladı - Independent Türkçe",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvOC10NEJvaVdwY2JKZ2d4Uzk0RGNOdU5NMHpiMW8zNjgtTHc5dHNWQlhsd20zYmRjdWV6UTg0aTBJTGdaczBYWnUxVDg?oc=5",
+      "summary": "Merkez Bankası 2027 yılı para politikası yol haritasını açıkladı Independent Türkçe",
+      "source": "Google News - Ekonomi",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-12-18 18:52 UTC"
+    },
+    {
+      "title": "Merkez Bankası, 2027 yılı para politikası ve yol haritasını açıkladı - TRT Haber",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZmpBOXYtRWxidTNNMjVvSHRGOTNaTFJEQ2h3cDBZVzdrTG14TVdOdXBMaVFnZ3N6dDNUTzZCdk1ENUNhSExOYjA3YS1nWDRyUVZJci00dkJvTGVlN0ZZMV9ncTJ3X0laa2FSalBhajRqbm9BMk5CZThaam1sWmpoVlRXNXU2Zk4xaDBHSjRvSEVxdlVVNnpmWUxDZjBUWUZTeHVBXzBPSU54UVNyalpuOGY1SWVMVFp1Qnc?oc=5",
+      "summary": "Merkez Bankası, 2027 yılı para politikası ve yol haritasını açıkladı TRT Haber",
+      "source": "Google News - Ekonomi",
+      "category": "Ekonomi ve Finans",
+      "published_at": "2026-12-18 18:35 UTC"
     }
   ]
 }
