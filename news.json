@@ -1,6 +1,222 @@
 {
-  "updated_at": "2026-12-20 00:29 UTC",
+  "updated_at": "2026-12-20 05:32 UTC",
   "items": [
+    {
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "source": "BBC World",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 05:26 UTC"
+    },
+    {
+      "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+      "image": "",
+      "link": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
+      "summary": "Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 05:17 UTC"
+    },
+    {
+      "title": "US strike on alleged drug boat in Caribbean kills four",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+      "summary": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 04:32 UTC"
+    },
+    {
+      "title": "Van'da görevi başında rahatsızlanan asker şehit oldu",
+      "image": "",
+      "link": "https://www.trthaber.com/haber/gundem/vanda-gorevi-basinda-rahatsizlanan-asker-sehit-oldu-967206.html",
+      "summary": "Milli Savunma Bakanlığı, Van Başkale'de görevi başında rahatsızlanarak hastaneye sevk edilen Piyade Er Mehmet Emin Topuz'un, tüm müdahalelere rağmen kurtarılamayarak şehit olduğunu bildirdi.",
+      "source": "TRT Haber",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 04:16 UTC"
+    },
+    {
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
+      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "source": "BBC World",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 04:15 UTC"
+    },
+    {
+      "title": "Australia’s Department of Home Affairs hit by cyberattack",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+      "summary": "Australia’s most powerful government department has come under cyber attack.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 03:55 UTC"
+    },
+    {
+      "title": "US Vice President JD Vance jeered at conservative convention",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
+      "summary": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 03:47 UTC"
+    },
+    {
+      "title": "Thief robs Brazilian reporter live on air",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
+      "summary": "A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 03:41 UTC"
+    },
+    {
+      "title": "5.7 magnitude earthquake hits eastern Turkiye",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+      "summary": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 03:32 UTC"
+    },
+    {
+      "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
+      "summary": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 03:14 UTC"
+    },
+    {
+      "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+      "image": "",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+      "summary": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 02:47 UTC"
+    },
+    {
+      "title": "Thousands join Israel’s biggest protest yet against new government",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+      "summary": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 02:13 UTC"
+    },
+    {
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "source": "BBC World",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 02:00 UTC"
+    },
+    {
+      "title": "Arjantin'den Türkiye'ye iadesi sağlanan suç örgütü elebaşı Camgöz'ü taşıyan uçak İstanbul Havalimanı'na indi",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/gundem/arjantinden-turkiyeye-iadesi-saglanan-suc-orgutu-elebasi-camgozu-tasiyan-ucak-istanbul-havalimanina-indi-/4164878",
+      "summary": "Brezilya ve Arjantin güvenlik birimleriyle yapılan işbirliği sonucunda Arjantin'de yakalanan ve Türkiye'ye iadesi sağlanan suç örgütü elebaşı Lider Camgöz'ü taşıyan uçak, İstanbul Havalimanı'na indi.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 01:50 UTC"
+    },
+    {
+      "title": "Haaretz yazarı: İsrail'in BM askerlerine ölümcül saldırısı Suriye'den çekilme çağrılarını güçlendirdi",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/haaretz-yazari-israilin-bm-askerlerine-olumcul-saldirisi-suriyeden-cekilme-cagrilarini-guclendirdi/4164876",
+      "summary": "İsrail'deki Haaretz gazetesi yazarı Zvi Barel, İsrail ordusunun Suriye'nin güneyindeki BM yerleşkesine düzenlediği saldırının, Türkiye'nin Suriye'deki siyasi-ekonomik varlığını güçlendirdiğini ileri sürdü.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 01:46 UTC"
+    },
+    {
+      "title": "ABD Kongre üyesi Massie, İsrail lobisinin kendisine karşı 30 milyon dolar harcadığını söyledi",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/abd-kongre-uyesi-massie-israil-lobisinin-kendisine-karsi-30-milyon-dolar-harcadigini-soyledi/4164875",
+      "summary": "ABD'de Cumhuriyetçi Temsilciler Meclisi üyesi Thomas Massie, İsrail yanlısı lobi gruplarının kendisinin yeniden seçilmesini engellemek için yaklaşık 30 milyon dolar harcadığını söyledi.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 01:44 UTC"
+    },
+    {
+      "title": "Avustralya'da perakende zincirleri ALDI ve Kmart siber güvenlik ihlallerinden etkilendi",
+      "image": "",
+      "link": "https://www.aa.com.tr/tr/dunya/avustralyada-perakende-zincirleri-aldi-ve-kmart-siber-guvenlik-ihlallerinden-etkilendi/4164874",
+      "summary": "Avustralya'da şirketleri hedef alan siber saldırılar artarken ülkenin önde gelen perakende zincirlerinden ALDI ve Kmart'ın siber güvenlik ihlallerinden etkilendiği bildirildi.",
+      "source": "Anadolu Ajansı",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 01:42 UTC"
+    },
+    {
+      "title": "13 year old Iranian girl invades pitch to hug favourite player",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+      "summary": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 01:41 UTC"
+    },
+    {
+      "title": "Why are US servicemen leaving the military?",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+      "summary": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 01:12 UTC"
+    },
+    {
+      "title": "Iraqi militias protest government disarmament order",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+      "summary": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 01:00 UTC"
+    },
+    {
+      "title": "Jordan executes three men for deadly church attack",
+      "image": "",
+      "link": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+      "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 00:54 UTC"
+    },
+    {
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d44/live/6839c040-fc04-11f1-857b-116d6e26972c.jpg",
+      "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+      "source": "BBC World",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 00:16 UTC"
+    },
+    {
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78c9/live/fbda0080-fbfa-11f1-a6a6-97f6d8dcd804.jpg",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "source": "BBC World",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 00:05 UTC"
+    },
+    {
+      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "image": "",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+      "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+      "source": "Al Jazeera",
+      "category": "Dünya ve Diplomasi",
+      "published_at": "2026-12-20 00:05 UTC"
+    },
     {
       "title": "Anti-govt protests erupt in Israel",
       "image": "",
@@ -11,15 +227,6 @@
       "published_at": "2026-12-20 00:04 UTC"
     },
     {
-      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-      "summary": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-20 00:00 UTC"
-    },
-    {
       "title": "Anthropic, Claude'un büyük dil modellerinin ön eğitimi araştırmalarında kullanımını kısıtlayacak",
       "image": "",
       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claudeun-buyuk-dil-modellerinin-on-egitimi-arastirmalarinda-kullanimini-kisitlayacak/4164855",
@@ -27,42 +234,6 @@
       "source": "Anadolu Ajansı",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-19 23:52 UTC"
-    },
-    {
-      "title": "Why has Nigeria’s national power grid crashed again?",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
-      "summary": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 23:48 UTC"
-    },
-    {
-      "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
-      "summary": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 23:46 UTC"
-    },
-    {
-      "title": "Iran claims the US is arming dissidents. Is it true?",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
-      "summary": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 23:44 UTC"
-    },
-    {
-      "title": "UN set for caretaker leader: Here’s what we know",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
-      "summary": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 23:11 UTC"
     },
     {
       "title": "Akdeniz'de 4 büyüklüğünde deprem",
@@ -92,37 +263,10 @@
       "published_at": "2026-12-19 22:16 UTC"
     },
     {
-      "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+      "title": "Van'da 5,7 büyüklüğünde deprem: 5 kişi yaralandı",
       "image": "",
-      "link": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "summary": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 22:11 UTC"
-    },
-    {
-      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
-      "summary": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 22:00 UTC"
-    },
-    {
-      "title": "Police fire tear gas as anti-government protests sweep France",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-      "summary": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 21:53 UTC"
-    },
-    {
-      "title": "Van'da 5,7 büyüklüğünde deprem",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
-      "summary": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu. İçişleri Bakanı Çiftçi, depremin ardından 26 artçı sarsıntı meydana geldiğini, 27 ihbar alındığını açıkladı. Saha tarama çalışmalarına destek vermek üzere Erzurum, Bitlis, Hakkari ve Diyarbakır'dan personel ve İHA görevlendirildi.",
+      "link": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-5-kisi-yaralandi-967203.html",
+      "summary": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu. İçişleri Bakanı Çiftçi, depremde 5 kişinin yaralandığını açıkladı. Saha tarama çalışmalarına destek vermek üzere Erzurum, Bitlis, Hakkari ve Diyarbakır'dan personel ve İHA görevlendirildi.",
       "source": "TRT Haber",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-19 21:49 UTC"
@@ -173,15 +317,6 @@
       "published_at": "2026-12-19 21:12 UTC"
     },
     {
-      "title": "Three survivors rescued after US boat strike in Pacific",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-      "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 21:10 UTC"
-    },
-    {
       "title": "Kaçak sigara balonları yolcu uçağına çarptı",
       "image": "",
       "link": "https://www.trthaber.com/haber/dunya/kacak-sigara-balonlari-yolcu-ucagina-carpti-967199.html",
@@ -189,24 +324,6 @@
       "source": "TRT Haber",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-19 21:05 UTC"
-    },
-    {
-      "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-      "summary": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 20:56 UTC"
-    },
-    {
-      "title": "Israel imposes sweeping movement restrictions across West Bank",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-      "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 20:52 UTC"
     },
     {
       "title": "Eyyüp Kadir İnandan Cumhurbaşkanı Erdoğanın İzmir ziyareti öncesi özel video",
@@ -227,22 +344,13 @@
       "published_at": "2026-12-19 20:40 UTC"
     },
     {
-      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
       "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
       "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
       "source": "BBC World",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-19 20:38 UTC"
-    },
-    {
-      "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-      "summary": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 20:24 UTC"
     },
     {
       "title": "Samsun Devlet Opera ve Balesi \"Fındıkkıran\" balesini sahneledi",
@@ -252,24 +360,6 @@
       "source": "Anadolu Ajansı",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-19 20:21 UTC"
-    },
-    {
-      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-      "image": "",
-      "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-      "summary": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 20:02 UTC"
-    },
-    {
-      "title": "Spotify Wrapped: How much does it know about you?",
-      "image": "",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
-      "summary": "How Spotify Wrapped turned personal listening data into a global marketing phenomenon.",
-      "source": "Al Jazeera",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 20:00 UTC"
     },
     {
       "title": "CSO Ada Ankara'da 50 çocuk baterist şarkıcı Ümit Sayın'la sahne aldı",
@@ -389,15 +479,6 @@
       "published_at": "2026-12-19 18:37 UTC"
     },
     {
-      "title": "Vanda bir depoda yangın",
-      "image": "",
-      "link": "https://www.trthaber.com/haber/turkiye/vanda-bir-depoda-yangin-967191.html",
-      "summary": "Vanın İpekyolu ilçesinde inşaat malzemelerinin olduğu bir depoda çıkan yangına müdahale ediliyor.",
-      "source": "TRT Haber",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 18:24 UTC"
-    },
-    {
       "title": "Altın, dolar, borsa... Haftanın en çok kazandıranı belli oldu - GÜNCEL - Ankara'nın Ekonomi Sitesi - Üreten Ankara",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUW9wNnNPVmlOSlpwNmxua1h3M0VWZF8ycHpSNi1pQVUtSGE3NnpRMGRnbGRvY1MtY1VHaDBUR1NVeERqaWlmV18zVWF1S1NRc3g2U2kwWFFyejNtLS1nWHVidkRIa1FoOUpKSWxTcXhWUEo1UzRJSTNMWm9aYTNHZmpqWHoySmJxVEpyWTFIZ1gwZzB6emE4?oc=5",
@@ -405,24 +486,6 @@
       "source": "Google News - Piyasalar",
       "category": "Piyasalar",
       "published_at": "2026-12-19 18:16 UTC"
-    },
-    {
-      "title": "Fransa'da polis göstericilere biber gazıyla müdahale etti",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/dunya/fransada-polis-gostericilere-biber-gaziyla-mudahale-etti/4164750",
-      "summary": "Fransa'da sendikalar ve Sarı Yelekliler'in çağrısıyla düzenlenen gösterilerde polis, başkent Paris başta olmak üzere farklı kentlerde göstericilere biber gazıyla müdahale etti.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 17:44 UTC"
-    },
-    {
-      "title": "Moskova'da restoranda çıkan yangında 9 kişi yaralandı",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/dunya/moskovada-restoranda-cikan-yanginda-9-kisi-yaralandi/4164743",
-      "summary": "Rusya'nın başkenti Moskova'da bir restoranda çıkan yangında 9 kişi yaralandı.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 17:25 UTC"
     },
     {
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -441,33 +504,6 @@
       "source": "Bloomberg HT",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-12-19 17:15 UTC"
-    },
-    {
-      "title": "Altın ve borsada kritik tarih! Gözler 23 Aralık'ta - Haber 500",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GZFUycjN1ZEFyMWs4YlBnZVJsRk1FMjBDTXB3MzFLZ0thamYtNUlvM3l5X2VYLUkzdjBWZ3VmYkF6dTV5VW9oNlMwVGhsdjRyRmpsdWUxQTNmTEIwb1BNQlFSWTV2dEZ2dkp4VWRqVDl5R3FOWVR5WnF3NFZuQQ?oc=5",
-      "summary": "Altın ve borsada kritik tarih! Gözler 23 Aralık'ta Haber 500",
-      "source": "Google News - Piyasalar",
-      "category": "Piyasalar",
-      "published_at": "2026-12-19 17:05 UTC"
-    },
-    {
-      "title": "\"4. Aile Çalıştayı\" sonuç bildirgesi açıklandı",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/gundem/4-aile-calistayi-sonuc-bildirgesi-aciklandi/4164730",
-      "summary": "İstanbul Aile Vakfı tarafından Büyük Aile Platformu ve Marmara Üniversitesi işbirliğiyle düzenlenen \"4. Aile Çalıştayı\"nın sonuç bildirgesi açıklandı.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 16:58 UTC"
-    },
-    {
-      "title": "Galatasaray, konuk ettiği Corendon Alanyaspor karşısında son dakikada 2 puan kaybetti",
-      "image": "",
-      "link": "https://www.aa.com.tr/tr/spor/galatasaray-konuk-ettigi-corendon-alanyaspor-karsisinda-son-dakikada-2-puan-kaybetti/4164728",
-      "summary": "Galatasaray, Trendyol Süper Lig'in 16. haftasında son dakikalarda yediği golle sahasında Corendon Alanyaspor ile 1-1 berabere kaldı.",
-      "source": "Anadolu Ajansı",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 16:56 UTC"
     },
     {
       "title": "Karadeniz'de üç gemiye İHA saldırısı: Romanya Rusya'yı suçladı, Türk kaptan kayıp",
@@ -513,6 +549,15 @@
       "source": "Bloomberg HT",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-12-19 14:30 UTC"
+    },
+    {
+      "title": "Yapay zekâ siber güvenlik alanını değiştiriyor; Vietnam buna nasıl yanıt veriyor? - Vietnam.vn",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYmE1YUN1RzVjQkRPRUU5Q256ZGlpcUJNZXVzbXM5NkRWWThOSXlhSlAzVXBKM3hQdEpVcnQ4NzRUcDFtMC1GQ1hubkJtUkZFeEdVMUhsY0xlYWR3RXR3cGZJbmxlSXEwS0tvNkZkZUY3dkVtMGpRTjRUalJpdHBWdFBNMUtIQ1B4QlhUbA?oc=5",
+      "summary": "Yapay zekâ siber güvenlik alanını değiştiriyor; Vietnam buna nasıl yanıt veriyor? Vietnam.vn",
+      "source": "Google News - Teknoloji",
+      "category": "Teknoloji ve Bilim",
+      "published_at": "2026-12-19 14:06 UTC"
     },
     {
       "title": "Trump'ın Fed yetkilisi Cook'a baskısı bitmiyor",
@@ -567,24 +612,6 @@
       "source": "Bloomberg HT",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-12-19 12:48 UTC"
-    },
-    {
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "source": "BBC World",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 12:37 UTC"
-    },
-    {
-      "title": "Borsa İstanbul’da geçen hafta yeni iş ilişkisi açıklayan şirketler - Borsa Gundem",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXE0YnE5WnFnbWRpNDJ2X2k2OC1zTGtSNW9zRXNBamtTX0Q2MFpibDZMWDR6YlhvUlF2Q0FJUzlON3BQOEFfU0tncDIwUHdFRHNyTjUxOGs4RHk2YlJPWWJCeHp3Y2YyQmcyd0ZjTDZ5bF9XRDZtcEpMM0xSM3VPQ29tZWlnYnJkZzJXc0tlY1p2S3d4T3daVFZRUjg?oc=5",
-      "summary": "Borsa İstanbul’da geçen hafta yeni iş ilişkisi açıklayan şirketler Borsa Gundem",
-      "source": "Google News - Piyasalar",
-      "category": "Piyasalar",
-      "published_at": "2026-12-19 12:30 UTC"
     },
     {
       "title": "Borsa İstanbul’da yüzde 60 getiri hesabı: Uzmanından kritik analiz - Ekonomim",
@@ -767,6 +794,15 @@
       "published_at": "2026-12-19 08:05 UTC"
     },
     {
+      "title": "Yatırım rehberi: Borsa ve dolar bu hafta değer kazandı - Canlı Gaste",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOFg4UV8yUU8yMms2ZmRaRm83dGNvc3JKVTEwSDZxc1JpZVZyUVFuOWtZaE9qWTJJaThfZGJ3UWx2Si12X3BpaW1tZW9oVDhQbENwdVA1cE5RUE5ISmlfS1VYR0NMby1oeGlJM2lPa25uZkpmWi14ckJOb002THhFMTZ1QUJPY0ItY1dpYkphVTU1QQ?oc=5",
+      "summary": "Yatırım rehberi: Borsa ve dolar bu hafta değer kazandı Canlı Gaste",
+      "source": "Google News - Piyasalar",
+      "category": "Piyasalar",
+      "published_at": "2026-12-19 08:00 UTC"
+    },
+    {
       "title": "US says thousands of Somali refugees could be deported",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
       "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
@@ -803,15 +839,6 @@
       "published_at": "2026-12-19 06:14 UTC"
     },
     {
-      "title": "Hedef yüzde 5: Merkez Bankası'nın yol haritası - Odatv",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVIxWG41RkNsX2dlOHpjYlZRZ0xMR1ZxYXlRbXpiOGE4TlE5bGk5aGI0RkktLWJpSUlnWHZtN3BOcTJvRG9pcEtlUGhNRnhUTF9pYWxld3BuTTRwaW56VHAxX2wtV0dzaWZjVDFlRWFEU2hLNVp3M2ZRYWx6Zkp1Zk42MVpKb0x4XzcwWg?oc=5",
-      "summary": "Hedef yüzde 5: Merkez Bankası'nın yol haritası Odatv",
-      "source": "Google News - Ekonomi",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-19 06:11 UTC"
-    },
-    {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
       "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
@@ -830,15 +857,6 @@
       "published_at": "2026-12-19 04:47 UTC"
     },
     {
-      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45c6/live/b0dffca0-f95d-11f1-a11e-7d1d67700488.jpg",
-      "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-      "source": "BBC World",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 01:13 UTC"
-    },
-    {
       "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69fb/live/b1d01980-fb40-11f1-857b-116d6e26972c.jpg",
       "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
@@ -846,15 +864,6 @@
       "source": "BBC World",
       "category": "Dünya ve Diplomasi",
       "published_at": "2026-12-19 00:16 UTC"
-    },
-    {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "source": "BBC World",
-      "category": "Dünya ve Diplomasi",
-      "published_at": "2026-12-19 00:12 UTC"
     },
     {
       "title": "'İnsan hayvanat bahçeleri': Eğlence ve eğitim kisvesi altında ırkçılık nasıl meşrulaştı?",
@@ -891,15 +900,6 @@
       "source": "Google News - Ekonomi",
       "category": "Ekonomi ve Finans",
       "published_at": "2026-12-18 18:52 UTC"
-    },
-    {
-      "title": "Merkez Bankası, 2027 yılı para politikası ve yol haritasını açıkladı - TRT Haber",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZmpBOXYtRWxidTNNMjVvSHRGOTNaTFJEQ2h3cDBZVzdrTG14TVdOdXBMaVFnZ3N6dDNUTzZCdk1ENUNhSExOYjA3YS1nWDRyUVZJci00dkJvTGVlN0ZZMV9ncTJ3X0laa2FSalBhajRqbm9BMk5CZThaam1sWmpoVlRXNXU2Zk4xaDBHSjRvSEVxdlVVNnpmWUxDZjBUWUZTeHVBXzBPSU54UVNyalpuOGY1SWVMVFp1Qnc?oc=5",
-      "summary": "Merkez Bankası, 2027 yılı para politikası ve yol haritasını açıkladı TRT Haber",
-      "source": "Google News - Ekonomi",
-      "category": "Ekonomi ve Finans",
-      "published_at": "2026-12-18 18:35 UTC"
     }
   ]
 }
